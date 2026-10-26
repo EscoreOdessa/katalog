@@ -2427,20 +2427,6 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 5.12,
-   "hv": false,
-   "price": {
-    "cash": 750,
-    "vat": 900,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
    "model": "Система керування Deye CONTROL BOX BOS-A-PDU-2 для Deye BOS-A-Pack7.68",
    "sup": "Atmo",
    "avail": "yes",
@@ -2451,6 +2437,20 @@
     "vat": 1098.2,
     "cur": "$"
    }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 750,
+    "vat": 900,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
   },
   {
    "cat": "bat",
@@ -2511,7 +2511,7 @@
    "cat": "bat",
    "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (10 АКБ по 16,08 = 160 кВт-год)",
    "sup": "Atmo",
-   "avail": "no",
+   "avail": "soon",
    "kwh": 160,
    "hv": true,
    "price": {
@@ -2524,7 +2524,7 @@
    "cat": "bat",
    "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (15 АКБ по 16,08 = 240 кВт-год)",
    "sup": "Atmo",
-   "avail": "no",
+   "avail": "soon",
    "kwh": 240,
    "hv": true,
    "price": {
@@ -3786,7 +3786,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 2400
+    "cash": 2400,
+    "vat": 2820
    }
   },
   {
@@ -3826,8 +3827,7 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 6700,
-    "vat": 7900
+    "cash": 6700
    }
   },
   {
@@ -4923,7 +4923,7 @@
    "cat": "bat",
    "model": "DEYE SE-F16-C",
    "sup": "RaTech",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": null,
    "hv": false,
    "price": {
@@ -5313,6 +5313,18 @@
    "hv": false,
    "price": {
     "cash": 245,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Felicity FLA24230 25.6V 230Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kwh": 5.89,
+   "hv": false,
+   "price": {
+    "cash": 850,
     "cur": "$"
    }
   },
