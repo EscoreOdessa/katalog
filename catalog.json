@@ -3751,14 +3751,13 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-20K-SG01HP3-EU-AM2 Deye WiFi (20 kW, 3 фази, 2 MPPT, HV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 20,
    "ph": 3,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 1540,
-    "vat": 1810
+    "cash": 1540
    }
   },
   {
