@@ -1780,7 +1780,7 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS125A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(480*830*235), 122kg Акция от 5 шт. — 1880.00 $ от 10 шт. — 1860.00 $ от 50 шт. — 1840.00 $",
+   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS125A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(480*830*235), 122kg",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
@@ -1887,7 +1887,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея DEYE BOS-G PRO, LiFePO4, HV, 51.2v 100AH, 5.12kwh",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 5.12,
    "hv": true,
    "price": {
@@ -2044,7 +2044,7 @@
   },
   {
    "cat": "bat",
-   "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 15 АКБ) !!!",
+   "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": null,
@@ -2053,6 +2053,19 @@
     "cash": 650,
     "cur": "у.е.",
     "vat": 770
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторная батарея High-Voltage Deye GB-W-Pack11.7-2-A3 HV, 11.7KWH Stackable Battery, BMS230A, 6000 cycles, IP20, 690x436x107mm, 92,2kg",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kwh": 11.7,
+   "hv": true,
+   "price": {
+    "cash": 1880,
+    "cur": "у.е.",
+    "vat": 2250
    }
   },
   {
@@ -2114,21 +2127,6 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-15K-SG05LP3-EU-SM2 (15 кВт, 3 фази, 2 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 15,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cash": 1840,
-    "vat": 2208,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
    "model": "Інвертор гібридний Deye SUN-50K-SG01HP3-EU-BM4 (50 кВт, 3 фази, 4 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "soon",
@@ -2169,6 +2167,21 @@
     "vat": 1704,
     "cur": "$"
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-15K-SG05LP3-EU-SM2 (15 кВт, 3 фази, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 15,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cash": 1840,
+    "vat": 2208,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -3128,12 +3141,12 @@
    "cat": "inv",
    "model": "Однофазний інвертор Deye SUN 12-K-SG02LP1-EU AM3-P (12кВт/48В)",
    "sup": "Intersolar",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1660,
+    "cash": 1700,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
@@ -3147,7 +3160,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1900,
+    "cash": 1870,
     "cur": "$"
    }
   },
@@ -3160,24 +3173,10 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1600,
+    "cash": 1570,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
-   "model": "Трифазний інвертор Deye SUN-16K-SG05LP3-EU-SM2 (16кВт/48В)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kw": 16,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cash": 1950,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -3214,10 +3213,23 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1800,
+    "cash": 1780,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Трифазний інвертор Deye SUN-20K-SG01HP3-EU-AM2 (20кВт/HV)",
+   "sup": "Intersolar",
+   "avail": "soon",
+   "kw": 20,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 1640,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -3228,7 +3240,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 2430,
+    "cash": 2500,
     "cur": "$"
    }
   },
@@ -3241,7 +3253,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 3930,
+    "cash": 3950,
     "cur": "$"
    }
   },
@@ -3266,7 +3278,7 @@
    "kwh": null,
    "hv": true,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
@@ -3279,7 +3291,7 @@
    "kwh": null,
    "hv": true,
    "price": {
-    "cash": 790,
+    "cash": 780,
     "cur": "$"
    }
   },
@@ -3292,18 +3304,6 @@
    "hv": true,
    "price": {
     "cash": 680,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Серверна стійка Deye BOS (12 мод.)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kwh": null,
-   "hv": true,
-   "price": {
-    "cash": 350,
     "cur": "$"
    }
   },
@@ -3413,7 +3413,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 750
+    "cash": 750,
+    "vat": 888
    },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
@@ -3765,13 +3766,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-20K-SG01HP3-EU-AM2 Deye WiFi (20 kW, 3 фази, 2 MPPT, HV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 20,
    "ph": 3,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 1540
+    "cash": 1540,
+    "vat": 1810
    }
   },
   {
@@ -3999,7 +4001,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2980
+    "vat": 3570
    }
   },
   {
@@ -4936,7 +4938,7 @@
    "cat": "bat",
    "model": "DEYE SE-F16-C",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": null,
    "hv": false,
    "price": {
@@ -5457,7 +5459,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1780,
+    "cash": 1750,
     "cur": "$"
    }
   },
