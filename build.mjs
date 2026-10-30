@@ -36,8 +36,9 @@ function classify(name) {
   if (/felicity/i.test(s) && /(інверт|инверт|IVEM|IVGM|IVPM|IVSM)/i.test(s)) return "inv";
   if (/felicity/i.test(s) && /(LiFePO|LFP|акумул|аккумул|батаре|АКБ|FL[AB]\d|LPBA|\d+\s*ah)/i.test(s)) return "bat";
   // Панелі: за ключовим словом (у т.ч. «фотоелектричний модуль») АБО за латинським брендом (на нормалізованому sB).
-  if (/(сонячн(а|у) панел|солнечн(ая|ую) панел|фотомодул|фотоелектричн|фотоэлектрич)/i.test(s) ||
-      /\b(Longi|Jinko|JA Solar|Canadian|Risen|Trina|Tongwei|ReneSola|Luxen|Sunerise|Solitek)\b/i.test(sB)) return "pan";
+  // «PV модуль …» — лише на ПОЧАТКУ назви (Atmo), бо кріплення пишуть «комплект кріплення 1 PV модуля».
+  if (/(сонячн(а|у) панел|солнечн(ая|ую) панел|фотомодул|фотоелектричн|фотоэлектрич)/i.test(s) || /^\s*PV[\s-]*модул/i.test(s) ||
+      /\b(Longi|Jinko|JA Solar|Canadian|Risen|Trina|Tongwei|ReneSola|Luxen|Sunerise|Solitek|AIKO|Astronergy)\b/i.test(sB)) return "pan";
   return null;
 }
 function parseInverter(name) {
@@ -194,7 +195,11 @@ async function yugtorg() {
 
 // ---------- Atmo (api-my.atmo.pro, JSON API, логін email/пароль → Bearer-токен) ----------
 const ATMO_BASE = "https://api-my.atmo.pro";
-const ATMO_CATS = [448, 494, 202]; // Інвертори (448), Акумуляторні батареї (494), Фотоелектричні модулі (202)
+// Інвертори (448), Акумуляторні батареї (494) — за категорією.
+// Панелі — НЕ за категорією: 21.10.2026 Atmo рознесли «Фотоелектричні модулі» (202) по підкатегоріях
+// (1252–1257, 1266…), а filters[categoryId]=202 підкатегорії не включає → панелі зникли з каталогу.
+// Тому панелі шукаємо проходом по ВСЬОМУ каталогу Atmo і відбираємо за назвою (classify === "pan").
+const ATMO_CATS = [448, 494];
 function deepFindToken(o) {
   if (!o || typeof o !== "object") return null;
   for (const k of Object.keys(o)) {
@@ -245,21 +250,28 @@ async function atmo() {
   if (!tok) return [];
   const H = { headers: { authorization: "Bearer " + tok, accept: "application/json" } };
   const items = [];
+  const seen = new Set(); // id товару — щоб не задвоїти, якщо позиція трапиться в кількох проходах
   let npA = 0;
-  for (const cid of ATMO_CATS) {
+  // null = весь каталог; only = які групи брати з цього проходу
+  const passes = [...ATMO_CATS.map((cid) => ({ cid, only: null })), { cid: null, only: "pan" }];
+  for (const { cid, only } of passes) {
+    const label = cid == null ? "весь каталог (панелі)" : "cat " + cid;
+    const before = items.length;
     for (let page = 1; page <= 40; page++) {
       let j;
       try {
-        const url = `${ATMO_BASE}/api/v1/products?pagination[page]=${page}&pagination[per_page]=100&filters[categoryId]=${cid}`;
+        const url = `${ATMO_BASE}/api/v1/products?pagination[page]=${page}&pagination[per_page]=100` + (cid != null ? `&filters[categoryId]=${cid}` : "");
         const res = await fetch(url, H);
-        if (!res.ok) { console.warn(`Atmo cat ${cid} p${page}: HTTP ${res.status}`); break; }
+        if (!res.ok) { console.warn(`Atmo ${label} p${page}: HTTP ${res.status}`); break; }
         j = await res.json();
-      } catch (e) { console.warn(`Atmo cat ${cid} p${page}: ${e.message}`); break; }
+      } catch (e) { console.warn(`Atmo ${label} p${page}: ${e.message}`); break; }
       const rows = (j.data && j.data.data) || [];
       if (!rows.length) break;
       for (const p of rows) {
         const name = p.name || "";
         const cat = classify(name); if (!cat) continue;
+        if (only && cat !== only) continue;
+        if (p.id != null) { if (seen.has(p.id)) continue; seen.add(p.id); }
         const avail = atmoAvail(p.quantity);
         const price = atmoPrice(p); if (price) npA++;
         const P = price ? { price } : {};
@@ -270,8 +282,10 @@ async function atmo() {
       const pi = j.data && j.data.paginatorInfo;
       if (pi && (pi.hasMorePages === false || (pi.currentPage && pi.lastPage && pi.currentPage >= pi.lastPage))) break;
     }
+    // гучне попередження: порожній прохід = Atmo щось змінили (категорії, назви, API)
+    if (items.length === before) console.warn(`⚠️ Atmo ${label}: 0 позицій — перевір структуру каталогу на my.atmo.pro`);
   }
-  console.log(`Atmo: ${items.length} позицій (${npA} з ціною)`);
+  console.log(`Atmo: ${items.length} позицій (${npA} з ціною): інв ${items.filter((i) => i.cat === "inv").length}, АКБ ${items.filter((i) => i.cat === "bat").length}, панелі ${items.filter((i) => i.cat === "pan").length}`);
   return items;
 }
 
