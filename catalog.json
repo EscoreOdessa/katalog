@@ -2551,7 +2551,7 @@
    "cat": "bat",
    "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (10 АКБ по 16,08 = 160 кВт-год)",
    "sup": "Atmo",
-   "avail": "soon",
+   "avail": "no",
    "kwh": 160,
    "hv": true,
    "price": {
@@ -5892,7 +5892,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 420,
+    "cash": 410,
     "cur": "$"
    }
   },
