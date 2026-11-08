@@ -5274,7 +5274,7 @@
    "cat": "inv",
    "model": "DEYE SUN-10K-SG02LP1",
    "sup": "RaTech",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 10,
    "ph": 1,
    "hv": false,
@@ -5621,8 +5621,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 765,
-    "vat": 890
+    "cash": 780,
+    "vat": 907
    },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
@@ -5635,8 +5635,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 750,
-    "vat": 872
+    "cash": 770,
+    "vat": 895
    }
   },
   {
