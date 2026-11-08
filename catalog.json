@@ -3315,19 +3315,9 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1450,
     "cur": "$"
    }
-  },
-  {
-   "cat": "inv",
-   "model": "Deye SUN-10K-SG02LP1-EU",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "kw": 10,
-   "ph": 1,
-   "hv": false,
-   "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -3447,7 +3437,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2350,
+    "cash": 2300,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -5050,7 +5040,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2581,
+    "cash": 2527,
     "vat": 3109,
     "cur": "$"
    },
@@ -5112,7 +5102,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 4301,
+    "cash": 4247,
     "vat": 5054,
     "cur": "$"
    }
