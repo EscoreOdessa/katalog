@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-14",
+ "generated": "2026-11-15",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -3310,7 +3310,7 @@
   },
   {
    "cat": "inv",
-   "model": "Deye SUN-6K-SG06LP1-EU",
+   "model": "Deye SUN-6K-SG05LP1-EU",
    "sup": "Sakoenergy",
    "avail": "soon",
    "kw": 6,
@@ -3319,7 +3319,17 @@
    "price": {
     "cash": 900,
     "cur": "$"
-   }
+   },
+   "ds": "https://drive.google.com/file/d/1Vf-VVprqHHqfJrGOZPIex6Wf6y4ccfRu/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Deye SUN-6K-SG06LP1-EU",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kw": 6,
+   "ph": 1,
+   "hv": false
   },
   {
    "cat": "inv",
@@ -3328,11 +3338,7 @@
    "avail": "soon",
    "kw": 8,
    "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1220,
-    "cur": "$"
-   }
+   "hv": false
   },
   {
    "cat": "inv",
@@ -3434,10 +3440,14 @@
    "cat": "inv",
    "model": "Deye SUN-15K-SG05LP3-EU-SM2",
    "sup": "Sakoenergy",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 15,
    "ph": 3,
    "hv": false,
+   "price": {
+    "cash": 1980,
+    "cur": "$"
+   },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
   {
@@ -3511,7 +3521,7 @@
    "cat": "inv",
    "model": "Deye SUN-80K-SG02HP3-EU-ЕM6 (80кВт/HV)",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 80,
    "ph": 3,
    "hv": true,
@@ -3594,15 +3604,6 @@
     "cash": 1150,
     "cur": "$"
    }
-  },
-  {
-   "cat": "inv",
-   "model": "Deye SUN-50K-G04 (50 кВт)",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "kw": 50,
-   "ph": null,
-   "hv": false
   },
   {
    "cat": "bat",
