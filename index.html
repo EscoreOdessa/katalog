@@ -14,6 +14,7 @@
   header p{margin:4px 0 0;font-size:13px;opacity:.85}
   main{max-width:960px;margin:0 auto;padding:16px}
   .banner{background:#fff8e1;border:1px solid #f0e0a0;border-radius:10px;padding:10px 14px;font-size:13px;color:#7a5b00;margin-bottom:14px}
+  .banner.err{background:#fdecea;border-color:#f5c2bd;color:#a12a1f}
   .tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
   .tab{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 16px;cursor:pointer;font-size:14px}
   .tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
@@ -70,6 +71,11 @@
 </main>
 
 <script>
+const CONFIG={
+  //збій - true, норма - false
+  DEMO_OUTAGE:false
+};
+const OUTAGE_MSG='Не вдалося отримати дані з сервера. Спробуйте пізніше';
 let DATA = [];
 const AV = {yes:['b-yes','В наявності'], soon:['b-soon','Очікується'], no:['b-no','Немає']};
 const SIZE_L = {small:'малий', med:'середній', large:'великий'};
@@ -92,6 +98,12 @@ qtyEl.addEventListener('change',e=>{state.qty=e.target.value;renderTable();});
 // initial=true лише при першому запуску (будує фільтри); фонові оновлення лише перемальовують таблицю,
 // щоб не збивати введені фільтри/пошук і фокус.
 function loadData(initial){
+  if(CONFIG.DEMO_OUTAGE){ // імітація збою: ніби вантажимо, потім помилка
+    return new Promise(r=>setTimeout(r,1500)).then(()=>{
+      DATA=[]; banner.textContent=OUTAGE_MSG; banner.classList.add('err');
+      if(initial) renderFilters(); renderTable();
+    });
+  }
   return fetch('catalog.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{
     DATA = j.items || [];
     const when = j.generated && j.generated!=='SAMPLE' ? ('оновлено: '+j.generated) : 'зразкові дані';
@@ -193,6 +205,12 @@ function renderFilters(){
 }
 // Таблиця перемальовується при кожній зміні фільтра — поля вводу лишаються на місці.
 function renderTable(){
+  if(CONFIG.DEMO_OUTAGE){
+    thead.innerHTML='<tr><th>Модель</th><th>Постачальник</th><th>Наявність</th><th>Ціна</th></tr>';
+    countEl.textContent='';
+    tbody.innerHTML='<tr><td class="empty" colspan="4">'+OUTAGE_MSG+'</td></tr>';
+    return;
+  }
   if(state.q.trim()){ // РЕЖИМ ПОШУКУ ЗА НАЗВОЮ — усі групи разом
     thead.innerHTML='<tr><th>Модель</th><th>Тип</th><th>Постачальник</th><th>Наявність</th><th>Ціна</th><th>Характеристика</th><th>Datasheet</th></tr>';
     const rows=DATA.filter(matchSearch).sort((a,b)=>(a.avail==='yes'?0:1)-(b.avail==='yes'?0:1));
