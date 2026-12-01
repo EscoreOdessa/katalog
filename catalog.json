@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -2073,7 +2073,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея High-Voltage Deye GB-W-Pack12,03-2-A3 HV, 11.7KWH Stackable Battery, BMS230A, 6000 cycles, IP20, 690x436x107mm, 92,2kg",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 11.7,
    "hv": true,
    "price": {
@@ -2123,6 +2123,49 @@
     "vat": 1704,
     "cur": "$"
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-16K-SG01LP1-EU-AM3-P (16 кВт, 1 фаза, 3 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 16,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1760,
+    "vat": 2112,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 30,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 2415,
+    "vat": 2898,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-10K-SG05LP3-EU-SM2 (10 кВт, 3 фази, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 10,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cash": 1445,
+    "vat": 1734,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -2185,49 +2228,6 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-16K-SG01LP1-EU-AM3-P (16 кВт, 1 фаза, 3 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 16,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1760,
-    "vat": 2112,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-30K-SG02HP3-EU (30 кВт, 3 фази, 3 МРРТ, HV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 30,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cash": 2415,
-    "vat": 2898,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-10K-SG05LP3-EU-SM2 (10 кВт, 3 фази, 2 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 10,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cash": 1445,
-    "vat": 1734,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
    "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
    "sup": "Atmo",
    "avail": "soon",
@@ -2242,15 +2242,15 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-100K-SG02HP3-EU-GM10 (100 кВт, 3 фази, 10 МРРТ, HV)",
+   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
    "sup": "Atmo",
    "avail": "soon",
-   "kw": 100,
-   "ph": 3,
-   "hv": true,
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
    "price": {
-    "cash": 6650,
-    "vat": 7980,
+    "cash": 1000,
+    "vat": 1200,
     "cur": "$"
    }
   },
@@ -2271,15 +2271,15 @@
   },
   {
    "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-8K-SG06LP1-EU-BM3 (8 кВт, 1 фаза, 3 МРРТ, LV)",
+   "model": "Інвертор гібридний Deye SUN-100K-SG02HP3-EU-GM10 (100 кВт, 3 фази, 10 МРРТ, HV)",
    "sup": "Atmo",
    "avail": "soon",
-   "kw": 8,
-   "ph": 1,
-   "hv": false,
+   "kw": 100,
+   "ph": 3,
+   "hv": true,
    "price": {
-    "cash": 1000,
-    "vat": 1200,
+    "cash": 6650,
+    "vat": 7980,
     "cur": "$"
    }
   },
@@ -2441,6 +2441,34 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 16,
+   "hv": false,
+   "price": {
+    "cash": 1700,
+    "vat": 2040,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 11.8,
+   "hv": false,
+   "price": {
+    "cash": 1485,
+    "vat": 1782,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
    "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
    "sup": "Atmo",
    "avail": "soon",
@@ -2452,20 +2480,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 11.8,
-   "hv": false,
-   "price": {
-    "cash": 1485,
-    "vat": 1782,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
   {
    "cat": "bat",
@@ -2492,20 +2506,6 @@
     "vat": 2220,
     "cur": "$"
    }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1700,
-    "vat": 2040,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
   {
    "cat": "bat",
@@ -2731,21 +2731,6 @@
   },
   {
    "cat": "pan",
-   "model": "PV модуль JA Solar JAM54D41-460/LR 460Wp, Mono",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 460,
-   "dim": null,
-   "size": "small",
-   "price": {
-    "cash": 74.53,
-    "vat": 89.42,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1AbwcWmCHFu9JeLwTtWZ1nMq0zICzerp8/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
    "model": "PV модуль Tongwei Solar TWMNH-66HD635 635Wp N-type Bifacial (200-400mm cable)",
    "sup": "Atmo",
    "avail": "yes",
@@ -2758,6 +2743,21 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1ThTksIrKQ-NMf87g2FFOJgruU-Q-vvT8/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
+   "model": "PV модуль JA Solar JAM54D41-460/LR 460Wp, Mono",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 460,
+   "dim": null,
+   "size": "small",
+   "price": {
+    "cash": 74.53,
+    "vat": 89.42,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1AbwcWmCHFu9JeLwTtWZ1nMq0zICzerp8/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -2969,6 +2969,20 @@
   },
   {
    "cat": "pan",
+   "model": "PV модуль JA Solar JAM66D45-625/LB 625 Wp, Bificial, n-type",
+   "sup": "Atmo",
+   "avail": "yes",
+   "watt": 625,
+   "dim": null,
+   "size": "large",
+   "price": {
+    "cash": 92.49,
+    "vat": 110.98,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "pan",
    "model": "PV модуль АІКО Solar AIKO-A610-MAH72Mw 610Wp N-type АВС Monofacial",
    "sup": "Atmo",
    "avail": "yes",
@@ -3025,20 +3039,6 @@
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1DJ40A4QXEG71i5j1QOE6r2C2iqNFkcC_/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
-   "model": "PV модуль JA Solar JAM66D45-625/LB 625 Wp, Bificial, n-type",
-   "sup": "Atmo",
-   "avail": "yes",
-   "watt": 625,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 92.49,
-    "vat": 110.98,
-    "cur": "$"
-   }
   },
   {
    "cat": "pan",
@@ -3330,7 +3330,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1140,
+    "cash": 1120,
     "cur": "$"
    }
   },
@@ -3338,7 +3338,7 @@
    "cat": "inv",
    "model": "Deye SUN-10K-SG06LP1-EU",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 10,
    "ph": 1,
    "hv": false,
@@ -3356,20 +3356,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1630,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Deye SUN-14K-SG01LP1-EU",
-   "sup": "Sakoenergy",
-   "avail": "yes",
-   "kw": 14,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1770,
+    "cash": 1580,
     "cur": "$"
    }
   },
@@ -3395,7 +3382,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1460,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
@@ -3423,7 +3410,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1920,
+    "cash": 1820,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -3437,7 +3424,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2250,
+    "cash": 2220,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -3482,7 +3469,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 5450,
+    "cash": 5370,
     "cur": "$"
    }
   },
@@ -3565,7 +3552,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    }
   },
@@ -3577,7 +3564,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1500,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -3590,7 +3577,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1780,
+    "cash": 1760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -3603,7 +3590,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1920,
+    "cash": 1900,
     "cur": "$"
    }
   },
@@ -3615,7 +3602,7 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 790,
+    "cash": 770,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
@@ -3735,7 +3722,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 630,
+    "cash": 590,
     "cur": "$"
    }
   },
@@ -3748,7 +3735,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 870,
+    "cash": 850,
     "cur": "$"
    }
   },
@@ -3761,7 +3748,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 870,
+    "cash": 850,
     "cur": "$"
    }
   },
@@ -3774,7 +3761,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1130,
+    "cash": 1070,
     "cur": "$"
    }
   },
@@ -3814,9 +3801,23 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1580,
+    "cash": 1540,
     "cur": "$"
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Однофазний інвертор Deye SUN 12-K-SG02LP1-EU AM3-P (12кВт/48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1540,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -3835,12 +3836,12 @@
    "cat": "inv",
    "model": "Трифазний інвертор Deye SUN-10K-SG05LP3-EU-SM2 (10кВт/48В)",
    "sup": "Intersolar",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 10,
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1600,
+    "cash": 1580,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
@@ -3854,7 +3855,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1650,
+    "cash": 1620,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
@@ -3868,7 +3869,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1900,
+    "cash": 1830,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -5380,17 +5381,179 @@
   },
   {
    "cat": "inv",
-   "model": "DEYE SUN-5K-SG05LP1",
+   "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE 5.1 PRO-В",
    "sup": "RaTech",
    "avail": "soon",
-   "kw": 5,
+   "kw": 6,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 810,
-    "vat": 942
+    "cash": 1500,
+    "vat": 1450
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 2450,
+    "vat": 2400
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-8K-SG06LP1 + Акумулятор Deye SE5.1PRO-В",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 1800,
+    "vat": 1750
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-8K-SG06LP1 + Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 2730,
+    "vat": 2690
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-12K-SG02LP1 + Акумулятор Deye SE5.1PRO-В",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 2250,
+    "vat": 2200
+   },
+   "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-12K-SG02LP1 + Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 3200,
+    "vat": 3150
+   },
+   "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-12K-SG05LP3 + Акумулятор Deye SE5.1PRO-В",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 2250,
+    "vat": 2200
+   },
+   "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-12K-SG05LP3+ Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 3200,
+    "vat": 3150
+   },
+   "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-15K-SG05LP3 + Акумулятор Deye SE5.1PRO-В",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 15,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 2530,
+    "vat": 2480
+   },
+   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-15K-SG05LP3 + Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 15,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 3500,
+    "vat": 3450
+   },
+   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-20K-SG05LP3 + Акумулятор Deye SE5.1PRO-В",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 20,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 3030,
+    "vat": 2980
+   },
+   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Інвертор SUN-20K-SG05LP3 + Акумулятор Deye SE F16",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": 20,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cur": "$",
+    "cash": 4000,
+    "vat": 3950
+   },
+   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -5446,8 +5609,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1100,
-    "vat": 1279
+    "cash": 1080,
+    "vat": 1271
    }
   },
   {
@@ -5460,8 +5623,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1500,
-    "vat": 1744
+    "cash": 1460,
+    "vat": 1718
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
@@ -5476,7 +5639,7 @@
    "price": {
     "cur": "$",
     "cash": 1560,
-    "vat": 1814
+    "vat": 1835
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
@@ -5490,8 +5653,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1560,
-    "vat": 1814
+    "cash": 1550,
+    "vat": 1824
    }
   },
   {
@@ -5505,7 +5668,7 @@
    "price": {
     "cur": "$",
     "cash": 1900,
-    "vat": 2209
+    "vat": 2235
    }
   },
   {
@@ -5518,8 +5681,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1510,
-    "vat": 1756
+    "cash": 1480,
+    "vat": 1741
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
   },
@@ -5533,24 +5696,10 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1600,
-    "vat": 1860
+    "cash": 1560,
+    "vat": 1814
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
-   "model": "DEYE SUN-14K-SG05LP3",
-   "sup": "RaTech",
-   "avail": "soon",
-   "kw": 14,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cur": "$",
-    "cash": 1840,
-    "vat": 2140
-   }
   },
   {
    "cat": "inv",
@@ -5562,39 +5711,10 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1920,
-    "vat": 2233
+    "cash": 1850,
+    "vat": 2151
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
-   "model": "DEYE SUN-16K-SG05LP3",
-   "sup": "RaTech",
-   "avail": "soon",
-   "kw": 16,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cur": "$",
-    "cash": 1970,
-    "vat": 2291
-   },
-   "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
-   "model": "DEYE SUN-18K-SG05LP3",
-   "sup": "RaTech",
-   "avail": "soon",
-   "kw": 18,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cur": "$",
-    "cash": 2100,
-    "vat": 2442
-   }
   },
   {
    "cat": "inv",
@@ -5760,8 +5880,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 800,
-    "vat": 930
+    "cash": 780,
+    "vat": 936
    }
   },
   {
@@ -5773,8 +5893,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 800,
-    "vat": 930
+    "cash": 770,
+    "vat": 924
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
   },
@@ -5787,8 +5907,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1525,
-    "vat": 1744
+    "cash": 1500,
+    "vat": 1800
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -5801,8 +5921,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1800,
-    "vat": 2093
+    "cash": 1750,
+    "vat": 2100
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -5816,7 +5936,7 @@
    "price": {
     "cur": "$",
     "cash": 780,
-    "vat": 907
+    "vat": 936
    },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
@@ -5830,7 +5950,7 @@
    "price": {
     "cur": "$",
     "cash": 770,
-    "vat": 895
+    "vat": 924
    }
   },
   {
@@ -5843,7 +5963,7 @@
    "price": {
     "cur": "$",
     "cash": 1150,
-    "vat": 1338
+    "vat": 1380
    },
    "ds": "https://drive.google.com/file/d/19mfwk_4IoUJu5M8gQwmrJDtvliqZBMDP/view?usp=sharing"
   },
@@ -5857,7 +5977,7 @@
    "price": {
     "cur": "$",
     "cash": 950,
-    "vat": 1105
+    "vat": 1140
    }
   },
   {
@@ -5883,7 +6003,7 @@
    "price": {
     "cur": "$",
     "cash": 1670,
-    "vat": 2150
+    "vat": 2100
    }
   },
   {
@@ -5895,8 +6015,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 1100,
-    "vat": 1700
+    "cash": 1150,
+    "vat": 1500
    }
   },
   {
@@ -5950,14 +6070,36 @@
    "price": {
     "cur": "$/Вт",
     "cashTiers": [
-     0.185,
      0.18,
-     0.18
+     0.175,
+     0.175
     ],
     "vatTiers": [
      null,
-     0.209,
-     0.209
+     0.21,
+     0.21
+    ]
+   }
+  },
+  {
+   "cat": "pan",
+   "model": "Astronergy 460M-96",
+   "sup": "RaTech",
+   "avail": "yes",
+   "watt": 460,
+   "dim": "1762×1134",
+   "size": "small",
+   "price": {
+    "cur": "$/Вт",
+    "cashTiers": [
+     0.17,
+     0.165,
+     0.165
+    ],
+    "vatTiers": [
+     null,
+     0.194,
+     0.194
     ]
    }
   },
@@ -5978,30 +6120,8 @@
     ],
     "vatTiers": [
      null,
-     0.198,
-     0.198
-    ]
-   }
-  },
-  {
-   "cat": "pan",
-   "model": "Astronergy 460M-96",
-   "sup": "RaTech",
-   "avail": "yes",
-   "watt": 460,
-   "dim": "1762×1134",
-   "size": "small",
-   "price": {
-    "cur": "$/Вт",
-    "cashTiers": [
-     0.18,
-     0.175,
-     0.175
-    ],
-    "vatTiers": [
-     null,
-     0.205,
-     0.205
+     0.2,
+     0.2
     ]
    }
   },
@@ -6016,7 +6136,7 @@
    "price": {
     "cur": "$/Вт",
     "cashTiers": [
-     0.165,
+     0.16,
      null,
      null
     ]
@@ -6033,14 +6153,14 @@
    "price": {
     "cur": "$/Вт",
     "cashTiers": [
-     0.173,
-     0.168,
-     0.168
+     0.165,
+     0.16,
+     0.16
     ],
     "vatTiers": [
      null,
-     0.195,
-     0.195
+     0.188,
+     0.188
     ]
    }
   },
@@ -6055,14 +6175,14 @@
    "price": {
     "cur": "$/Вт",
     "cashTiers": [
-     0.17,
-     0.163,
-     0.163
+     0.165,
+     0.16,
+     0.16
     ],
     "vatTiers": [
      null,
-     0.19,
-     0.19
+     0.192,
+     0.192
     ]
    }
   },
@@ -6077,14 +6197,9 @@
    "price": {
     "cur": "$/Вт",
     "cashTiers": [
-     0.172,
+     0.165,
      null,
      null
-    ],
-    "vatTiers": [
-     null,
-     0.2,
-     0.2
     ]
    }
   },
@@ -6108,6 +6223,19 @@
      0.7,
      0.7
     ]
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Deye SUN-8K-SG06LP1-EU-BM3 8 кВт 48 В 1 фаза WiFi",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 8,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1100,
+    "cur": "$"
    }
   },
   {
@@ -6220,7 +6348,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 800,
+    "cash": 790,
     "cur": "$"
    }
   },
