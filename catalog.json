@@ -2940,7 +2940,7 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS160-230A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(556*864*233), 123kg Акция от 5 шт. — 1770.00 $ от 10 шт. — 1760.00 $ от 20 шт. — 1750.00 $",
+   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS160-230A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(556*864*233), 123kg Акция от 5 шт. — 1740.00 $",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
@@ -3320,7 +3320,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 850,
+    "cash": 820,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Vf-VVprqHHqfJrGOZPIex6Wf6y4ccfRu/view?usp=sharing"
@@ -3347,7 +3347,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1050,
+    "cash": 1040,
     "cur": "$"
    }
   },
@@ -3358,11 +3358,7 @@
    "avail": "soon",
    "kw": 10,
    "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1460,
-    "cur": "$"
-   }
+   "hv": false
   },
   {
    "cat": "inv",
@@ -3373,7 +3369,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1530,
+    "cash": 1520,
     "cur": "$"
    }
   },
@@ -3413,7 +3409,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1650,
+    "cash": 1620,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
