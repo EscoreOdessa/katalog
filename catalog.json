@@ -4156,7 +4156,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея GB-L-Pack5.76-H7 Deye (High-Voltage LiFePO4 51,2V 100Ah 5,76kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 5.76,
    "hv": false,
    "price": {
@@ -4168,7 +4168,7 @@
    "cat": "bat",
    "model": "Блок керування кластером високовольтної батареї GB-L-PDU-H+GB-L-Base-A Deye High Voltage control box + Base",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": null,
    "hv": false,
    "price": {
@@ -4245,7 +4245,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F12 С Deye (LiFePO4 51,2V 230Ah 11.8 kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 11.8,
    "hv": false,
    "price": {
@@ -4272,7 +4272,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F16Max Deye (LiFePO4 51,2V 314Ah 16 kWh heated) з підігрівом",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 16,
    "hv": false,
    "price": {
@@ -4402,7 +4402,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 685
+    "cash": 645
    }
   },
   {
@@ -4517,7 +4517,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-20K-SG05LP3-EU-SM2 Deye WiFi (20 kW, 3 фази, 2 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 20,
    "ph": 3,
    "hv": false,
@@ -4546,7 +4546,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 50,
    "ph": 3,
    "hv": true,
@@ -5092,7 +5092,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1667,
+    "cash": 1591,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
@@ -6334,7 +6334,7 @@
    "kwh": 7.17,
    "hv": false,
    "price": {
-    "cash": 980,
+    "cash": 920,
     "cur": "$"
    }
   },
