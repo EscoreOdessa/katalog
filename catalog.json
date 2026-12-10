@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -6203,6 +6203,19 @@
   },
   {
    "cat": "inv",
+   "model": "Felicity IVEM4024-II 24В 4 кВт",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 4,
+   "ph": null,
+   "hv": false,
+   "price": {
+    "cash": 320,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
    "model": "Felicity IVEM6048-II 48В 6 кВт",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -6307,23 +6320,11 @@
    "cat": "bat",
    "model": "Felicity FLA48100 51.2V 100Ah LiFePO4",
    "sup": "Avtonomka",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 790,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Felicity FLS48100SG2 51.2V 100Ah LiFePO4",
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "kwh": 5.12,
-   "hv": false,
-   "price": {
-    "cash": 740,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -6395,7 +6396,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1685,
+    "cash": 1670,
     "cur": "$"
    }
   },
@@ -6407,7 +6408,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1700,
+    "cash": 1680,
     "cur": "$"
    }
   },
