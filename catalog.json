@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -3179,7 +3179,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея High-Voltage DEYE BOS-B-Pack16-A3 LiFePO4 HV, 51.2V 314Ah, 16.08KW/h, BMS180A, 6000 cycles, IP20, 795x526x274mm, 132kg",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -3347,7 +3347,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1040,
+    "cash": 1030,
     "cur": "$"
    }
   },
@@ -3382,7 +3382,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1880,
+    "cash": 1850,
     "cur": "$"
    }
   },
@@ -3565,7 +3565,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    }
   },
@@ -3577,7 +3577,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1500,
+    "cash": 1480,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -3603,7 +3603,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1900,
+    "cash": 1880,
     "cur": "$"
    }
   },
@@ -3615,7 +3615,7 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
@@ -4189,7 +4189,6 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 520,
     "vat": 620
    }
   },
@@ -4511,13 +4510,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 50,
    "ph": 3,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 3995
+    "cash": 3995,
+    "vat": 4720
    }
   },
   {
@@ -4530,8 +4530,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 5425,
-    "vat": 6400
+    "cash": 5210,
+    "vat": 6250
    }
   },
   {
@@ -4544,8 +4544,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 6360,
-    "vat": 7600
+    "cash": 6180,
+    "vat": 7415
    }
   },
   {
@@ -6190,6 +6190,19 @@
   },
   {
    "cat": "inv",
+   "model": "Deye SUN-6.6K-OG03LP1-EU-AM2 (OFF-GRID) 6.6 кВт 48 В 1 фаза",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 550,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
    "model": "Deye SUN-8K-SG06LP1-EU-BM3 8 кВт 48 В 1 фаза WiFi",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -6276,6 +6289,19 @@
    "hv": false,
    "price": {
     "cash": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Felicity IVGM20KLP3G1 20 кВт 48 В 3 фази",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": 20,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 2100,
     "cur": "$"
    }
   },
