@@ -1348,7 +1348,7 @@
   },
   {
    "cat": "inv",
-   "model": "Сетевой солнечный инвертор трехфазный (on-grid) Deye SUN-20K-G04, 20кВт, 2 МРРT(200-850V), WiFi, RS485/RS232, IP65, (362×577×215mm), 23 кг",
+   "model": "Сетевой солнечный инвертор трехфазный (on-grid) Deye SUN-20K-G05, 20кВт, 2 МРРT(200-850V), WiFi, RS485/RS232, IP65, (362×577×215mm), 23 кг",
    "sup": "YugTorg",
    "avail": "yes",
    "kw": 20,
@@ -3501,6 +3501,18 @@
   },
   {
    "cat": "bat",
+   "model": "Акумулятор високовольтний Deye BOS-GM 5.1 (старая версия)",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 770,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Акумулятор високовольтний Deye BOS-G Pro 5.1 kwt",
    "sup": "Sakoenergy",
    "avail": "soon",
@@ -3708,7 +3720,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 560,
+    "cash": 520,
     "cur": "$"
    }
   },
@@ -3987,15 +3999,28 @@
   },
   {
    "cat": "bat",
-   "model": "BMS Модуль Deye BOS HVB-750V/100A",
+   "model": "BMS Модуль Deye BOS-G-PDU-2 (для BOS-G-Pro 5,1)",
    "sup": "Intersolar",
    "avail": "yes",
    "kwh": null,
    "hv": true,
    "price": {
-    "cash": 680,
+    "cash": 830,
     "cur": "$"
    }
+  },
+  {
+   "cat": "bat",
+   "model": "Акумуляторна батарея модульна Deye BOS-G-Pack5,1 Pro 51,2V (100A)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 830,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -4209,12 +4234,13 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F5 Pro-С Deye (LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 5.12,
    "hv": false,
    "price": {
     "cur": "$",
-    "vat": 880
+    "cash": 710,
+    "vat": 840
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
   },
@@ -4227,7 +4253,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1470
+    "cash": 1415
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -4240,7 +4266,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1710,
+    "cash": 1650,
     "vat": 2040
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -4254,7 +4280,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1880
+    "cash": 1790
    }
   },
   {
@@ -4342,7 +4368,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1710
+    "cash": 1650
    }
   },
   {
@@ -4354,7 +4380,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2100
+    "cash": 1950
    }
   },
   {
@@ -4392,7 +4418,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 730
+    "cash": 710,
+    "vat": 845
    }
   },
   {
@@ -4405,7 +4432,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 990
+    "cash": 960
    }
   },
   {
@@ -4425,13 +4452,14 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG06LP1-EU-BM3 Deye WiFi (12 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1405
+    "cash": 1405,
+    "vat": 1660
    }
   },
   {
@@ -4459,7 +4487,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1805,
+    "cash": 1775,
     "vat": 2130
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -4487,7 +4515,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2205,
+    "cash": 2110,
     "vat": 2600
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -6197,7 +6225,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 550,
+    "cash": 520,
     "cur": "$"
    }
   },
@@ -6410,7 +6438,7 @@
    "kwh": 14.34,
    "hv": false,
    "price": {
-    "cash": 1600,
+    "cash": 1650,
     "cur": "$"
    }
   },
@@ -6422,7 +6450,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1670,
+    "cash": 1650,
     "cur": "$"
    }
   },
