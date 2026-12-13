@@ -2940,13 +2940,13 @@
   },
   {
    "cat": "bat",
-   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS160-230A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(556*864*233), 123kg Акция от 5 шт. — 1740.00 $",
+   "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16-C, 51,2V 314Ah 16KW, BMS160-230A до 32 parallel, CAN&RS485, IP20, 6000Cycles,(556*864*233), 123kg",
    "sup": "YugTorg",
    "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1750,
+    "cash": 1700,
     "cur": "у.е.",
     "vat": 2150
    },
