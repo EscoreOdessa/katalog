@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -2919,9 +2919,9 @@
    "kwh": 11.8,
    "hv": false,
    "price": {
-    "cash": 1480,
+    "cash": 1450,
     "cur": "у.е.",
-    "vat": 1800
+    "vat": 1700
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -2946,9 +2946,9 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1700,
+    "cash": 1750,
     "cur": "у.е.",
-    "vat": 2150
+    "vat": 2050
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -4163,7 +4163,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 888
+    "cash": 840
    }
   },
   {
@@ -4175,7 +4175,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 540
+    "cash": 510
    }
   },
   {
@@ -4226,8 +4226,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 745,
-    "vat": 880
+    "cash": 710,
+    "vat": 840
    }
   },
   {
@@ -4239,7 +4239,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 710,
+    "cash": 705,
     "vat": 840
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
@@ -4248,12 +4248,12 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F12 С Deye (LiFePO4 51,2V 230Ah 11.8 kWh)",
    "sup": "Price H",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": 11.8,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1415
+    "cash": 1395
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -4267,7 +4267,7 @@
    "price": {
     "cur": "$",
     "cash": 1650,
-    "vat": 2040
+    "vat": 1980
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -4445,7 +4445,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1345
+    "cash": 1265
    }
   },
   {
@@ -4458,8 +4458,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1405,
-    "vat": 1660
+    "cash": 1320,
+    "vat": 1580
    }
   },
   {
@@ -4472,8 +4472,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1485,
-    "vat": 1720
+    "cash": 1410,
+    "vat": 1690
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
   },
@@ -4487,8 +4487,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1775,
-    "vat": 2130
+    "cash": 1735,
+    "vat": 2080
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
@@ -4516,7 +4516,7 @@
    "price": {
     "cur": "$",
     "cash": 2110,
-    "vat": 2600
+    "vat": 2530
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
@@ -4544,8 +4544,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 3995,
-    "vat": 4720
+    "cash": 3695,
+    "vat": 4430
    }
   },
   {
@@ -4558,8 +4558,8 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 5210,
-    "vat": 6250
+    "cash": 5060,
+    "vat": 6070
    }
   },
   {
@@ -6324,7 +6324,7 @@
    "cat": "inv",
    "model": "Felicity IVGM20KLP3G1 20 кВт 48 В 3 фази",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 20,
    "ph": 3,
    "hv": true,
@@ -6426,7 +6426,7 @@
    "kwh": 14.34,
    "hv": false,
    "price": {
-    "cash": 1500,
+    "cash": 1550,
     "cur": "$"
    }
   },
@@ -6462,7 +6462,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1680,
+    "cash": 1710,
     "cur": "$"
    }
   },
