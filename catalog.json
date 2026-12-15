@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -3230,20 +3230,6 @@
   },
   {
    "cat": "pan",
-   "model": "Longi Hi-Mo LR7-72HGD 620w (двухсторонние)",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "watt": 620,
-   "dim": null,
-   "size": "large",
-   "price": {
-    "cash": 100,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1PDTfzF7RApdLF7sG3ySxyDg_xUmyheRv/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
    "model": "Longi Hi-MO X10 LR7-72HVD 645W (двухсторонние)",
    "sup": "Sakoenergy",
    "avail": "yes",
@@ -3320,7 +3306,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 820,
+    "cash": 800,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1Vf-VVprqHHqfJrGOZPIex6Wf6y4ccfRu/view?usp=sharing"
@@ -3334,7 +3320,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -3347,7 +3333,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1030,
+    "cash": 1020,
     "cur": "$"
    }
   },
@@ -3369,7 +3355,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1480,
     "cur": "$"
    }
   },
@@ -3409,7 +3395,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1620,
+    "cash": 1480,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
@@ -3423,7 +3409,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1820,
+    "cash": 1800,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -3437,7 +3423,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2220,
+    "cash": 2200,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -3577,7 +3563,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 760,
+    "cash": 750,
     "cur": "$"
    }
   },
@@ -3615,7 +3601,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1880,
+    "cash": 1860,
     "cur": "$"
    }
   },
@@ -3646,19 +3632,6 @@
   },
   {
    "cat": "pan",
-   "model": "Сонячна панель HANERSUN HiTouch 6N HN21RN-54HT 500W (Двостороння) (1961x1134x30mm)",
-   "sup": "Intersolar",
-   "avail": "soon",
-   "watt": 500,
-   "dim": "1961×1134",
-   "size": "large",
-   "price": {
-    "cash": 86,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "pan",
    "model": "Сонячна панель Jinko Tiger Neo N-type 72HL4-590BDV Bifacical (590 Вт) (2278×1134×30mm)",
    "sup": "Intersolar",
    "avail": "yes",
@@ -3683,20 +3656,6 @@
     "cash": 109,
     "cur": "$"
    }
-  },
-  {
-   "cat": "pan",
-   "model": "Сонячна панель Longi LR8-66HGD-615M Bifacical (615Вт) (2382x1134x30mm)",
-   "sup": "Intersolar",
-   "avail": "soon",
-   "watt": 615,
-   "dim": "2382×1134",
-   "size": "large",
-   "price": {
-    "cash": 93,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1MlcaC8l-yIgtavlFrtcqZR98h6gM_0MF/view?usp=sharing"
   },
   {
    "cat": "pan",
@@ -3733,7 +3692,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 810,
+    "cash": 790,
     "cur": "$"
    }
   },
@@ -3746,7 +3705,20 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1040,
+    "cash": 1020,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "inv",
+   "model": "Однофазний інвертор Deye SUN 10-K SG06LP1 EU-CM3 (10кВт/48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 10,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1420,
     "cur": "$"
    }
   },
@@ -3759,23 +3731,10 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1450,
+    "cash": 1420,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
-  },
-  {
-   "cat": "inv",
-   "model": "Однофазний інвертор Deye SUN 10-K SG06LP1 EU-CM3 (10кВт/48В)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kw": 10,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 1450,
-    "cur": "$"
-   }
   },
   {
    "cat": "inv",
@@ -3786,9 +3745,23 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1520,
+    "cash": 1490,
     "cur": "$"
    }
+  },
+  {
+   "cat": "inv",
+   "model": "Однофазний інвертор Deye SUN 12-K-SG02LP1-EU AM3-P (12кВт/48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 12,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 1490,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
   {
    "cat": "inv",
@@ -3879,7 +3852,7 @@
    "kwh": 5.1,
    "hv": false,
    "price": {
-    "cash": 770,
+    "cash": 760,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
@@ -3929,7 +3902,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1730,
+    "cash": 1690,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -4496,7 +4469,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-16K-SG01LP1-EU Deye WiFi (16 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 16,
    "ph": 1,
    "hv": false,
@@ -4530,7 +4503,7 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 2280,
+    "cash": 2195,
     "vat": 2440
    }
   },
@@ -4538,7 +4511,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-50K-SG01HP3-EU-BM4 Deye WiFi (50 kW, 3 фази, 4 MPPT, HV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 50,
    "ph": 3,
    "hv": true,
@@ -5374,7 +5347,7 @@
    "cat": "inv",
    "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE 5.1 PRO-В",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -5388,7 +5361,7 @@
    "cat": "inv",
    "model": "Інвертор SUN-6K-SG06LP1 + Акумулятор Deye SE F16",
    "sup": "RaTech",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -6374,11 +6347,11 @@
    "cat": "bat",
    "model": "Felicity FLA48100 51.2V 100Ah LiFePO4",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 750,
+    "cash": 735,
     "cur": "$"
    }
   },
@@ -6402,7 +6375,7 @@
    "kwh": 11.78,
    "hv": false,
    "price": {
-    "cash": 1370,
+    "cash": 1330,
     "cur": "$"
    }
   },
