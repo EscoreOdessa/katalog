@@ -3183,9 +3183,9 @@
    "kwh": 16.08,
    "hv": true,
    "price": {
-    "cash": 1770,
+    "cash": 1900,
     "cur": "у.е.",
-    "vat": 1990
+    "vat": 2200
    },
    "ds": "https://drive.google.com/file/d/1yHTbpTvkjUj1R1ugKm69yhPopt8dFw2E/view?usp=drive_link"
   },
@@ -3199,7 +3199,7 @@
    "price": {
     "cash": 965,
     "cur": "у.е.",
-    "vat": 1080
+    "vat": 1120
    }
   },
   {
@@ -3264,10 +3264,6 @@
    "watt": 650,
    "dim": null,
    "size": "large",
-   "price": {
-    "cash": 100,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/1awbrcqFqujX77zM1CCkLPVTOH6ZThu6R/view?usp=sharing"
   },
   {
@@ -3891,7 +3887,7 @@
    "kwh": 12,
    "hv": false,
    "price": {
-    "cash": 1500,
+    "cash": 1460,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -4436,14 +4432,13 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-12K-SG06LP1-EU-BM3 Deye WiFi (12 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 12,
    "ph": 1,
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1320,
-    "vat": 1580
+    "cash": 1320
    }
   },
   {
@@ -4514,7 +4509,7 @@
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 2195,
+    "cash": 2280,
     "vat": 2440
    }
   },
@@ -4602,11 +4597,11 @@
   },
   {
    "cat": "inv",
-   "model": "Deye Мережевий інвертор SUN-10K-G02P1-EU-AM2 (10 kW, 1 фаза, 2 MPPT)",
+   "model": "https://helius.ua/product/merezhevyj-invertor-sun-10k-g-deye-wifi-10-kw-1-faza-2-mppt/",
    "sup": "Price H",
    "avail": "yes",
    "kw": 10,
-   "ph": 1,
+   "ph": null,
    "hv": false,
    "price": {
     "cur": "$",
