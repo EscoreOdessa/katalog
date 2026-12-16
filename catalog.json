@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -2814,7 +2814,7 @@
    "price": {
     "cash": 790,
     "cur": "у.е.",
-    "vat": 950
+    "vat": 940
    }
   },
   {
@@ -2825,9 +2825,9 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 780,
+    "cash": 760,
     "cur": "у.е.",
-    "vat": 930
+    "vat": 920
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
   },
@@ -2867,7 +2867,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 800,
+    "cash": 780,
     "cur": "у.е.",
     "vat": 930
    }
@@ -2946,7 +2946,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1750,
+    "cash": 1700,
     "cur": "у.е.",
     "vat": 2050
    },
@@ -3193,7 +3193,7 @@
    "cat": "bat",
    "model": "Блок управления для батарей DEYE BOS-B-PDU-2-A, 200-1000Vdc, 180A, IP20, 789x526x167mm, 32kg (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -3206,7 +3206,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": null,
    "hv": true,
    "price": {
@@ -3632,6 +3632,20 @@
   },
   {
    "cat": "pan",
+   "model": "Сонячна панель JA Solar JAM54D40 LB 465W Bifacial, Black Frame (465 Вт)",
+   "sup": "Intersolar",
+   "avail": "soon",
+   "watt": 465,
+   "dim": null,
+   "size": "small",
+   "price": {
+    "cash": 79,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1AbwcWmCHFu9JeLwTtWZ1nMq0zICzerp8/view?usp=sharing"
+  },
+  {
+   "cat": "pan",
    "model": "Сонячна панель Jinko Tiger Neo N-type 72HL4-590BDV Bifacical (590 Вт) (2278×1134×30mm)",
    "sup": "Intersolar",
    "avail": "yes",
@@ -3972,28 +3986,25 @@
   },
   {
    "cat": "bat",
-   "model": "BMS Модуль Deye BOS-G-PDU-2 (для BOS-G-Pro 5,1)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kwh": null,
-   "hv": true,
-   "price": {
-    "cash": 830,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
    "model": "Акумуляторна батарея модульна Deye BOS-G-Pack5,1 Pro 51,2V (100A)",
    "sup": "Intersolar",
-   "avail": "yes",
+   "avail": "soon",
    "kwh": null,
    "hv": true,
-   "price": {
-    "cash": 830,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
+  },
+  {
+   "cat": "inv",
+   "model": "Deye Мережевий трифазний інвертор LIVOLTEK GT3-30KТ1 (30кВт)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 30,
+   "ph": 3,
+   "hv": false,
+   "price": {
+    "cash": 1132,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -4378,7 +4389,7 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 645
+    "cash": 540
    }
   },
   {
@@ -4412,7 +4423,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-10K-SG06LP1-EU-BM3 Deye WiFi (10 kW, 1 фаза, 3 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 10,
    "ph": 1,
    "hv": false,
