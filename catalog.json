@@ -5550,8 +5550,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 800,
-    "vat": 930
+    "cash": 750,
+    "vat": 872
    }
   },
   {
@@ -5579,8 +5579,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1050,
-    "vat": 1221
+    "cash": 1000,
+    "vat": 1163
    }
   },
   {
@@ -5593,8 +5593,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1430,
-    "vat": 1682
+    "cash": 1350,
+    "vat": 1570
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
@@ -5608,8 +5608,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1768
+    "cash": 1450,
+    "vat": 1686
    },
    "ds": "https://drive.google.com/file/d/1hXaL0yRyD0RsTSEo5uxCl5eolqc7up0D/view?usp=sharing"
   },
@@ -5623,8 +5623,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1788
+    "cash": 1430,
+    "vat": 1663
    }
   },
   {
@@ -5638,7 +5638,7 @@
    "price": {
     "cur": "$",
     "cash": 1850,
-    "vat": 2176
+    "vat": 2152
    }
   },
   {
@@ -5651,8 +5651,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1480,
-    "vat": 1741
+    "cash": 1410,
+    "vat": 1640
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
   },
@@ -5666,8 +5666,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1520,
-    "vat": 1767
+    "cash": 1470,
+    "vat": 1709
    },
    "ds": "https://drive.google.com/file/d/1fjs6tWGfMI20ASXNTmtBZjXSNJlhYcv6/view?usp=sharing"
   },
@@ -5681,8 +5681,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1820,
-    "vat": 2116
+    "cash": 1780,
+    "vat": 2070
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
@@ -5696,8 +5696,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 2270,
-    "vat": 2640
+    "cash": 2200,
+    "vat": 2558
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
   },
@@ -5850,8 +5850,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 755,
-    "vat": 936
+    "cash": 730,
+    "vat": 850
    }
   },
   {
@@ -5863,8 +5863,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 750,
-    "vat": 924
+    "cash": 720,
+    "vat": 840
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
   },
@@ -5877,8 +5877,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1475,
-    "vat": 1800
+    "cash": 1430,
+    "vat": 1665
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
@@ -5891,8 +5891,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 1725,
-    "vat": 2006
+    "cash": 1690,
+    "vat": 1970
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
