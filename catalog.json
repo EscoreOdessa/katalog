@@ -3258,16 +3258,6 @@
   },
   {
    "cat": "pan",
-   "model": "Longi Hi-MO X10 LR7-72HVD 650W (двухсторонние)",
-   "sup": "Sakoenergy",
-   "avail": "soon",
-   "watt": 650,
-   "dim": null,
-   "size": "large",
-   "ds": "https://drive.google.com/file/d/1awbrcqFqujX77zM1CCkLPVTOH6ZThu6R/view?usp=sharing"
-  },
-  {
-   "cat": "pan",
    "model": "Jinko Tiger Neo III JKM470N-48QL6-DV 470w (односторонние)",
    "sup": "Sakoenergy",
    "avail": "yes",
@@ -4228,7 +4218,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F12 С Deye (LiFePO4 51,2V 230Ah 11.8 kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 11.8,
    "hv": false,
    "price": {
@@ -4755,7 +4745,7 @@
    "cat": "inv",
    "model": "Deye Система зберігання енергії P100-6-H FoxESS Avocado logo (Гібридний інвертор (6 кВт, 1 фаза, 3 MPPT), Акумуляторна батарея 10 кВт, BMS)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -5344,7 +5334,7 @@
    "kwh": null,
    "hv": false,
    "price": {
-    "cash": 753,
+    "cash": 737,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
