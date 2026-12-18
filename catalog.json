@@ -4091,11 +4091,7 @@
    "avail": "yes",
    "watt": 314,
    "dim": null,
-   "size": "small",
-   "price": {
-    "cash": 1650,
-    "cur": "$"
-   }
+   "size": "small"
   },
   {
    "cat": "bat",
