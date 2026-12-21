@@ -2982,7 +2982,7 @@
    "cat": "bat",
    "model": "Аккумуляторная батарея Deye LiFePO4 SE-F16 MAX (H) с подогевом,51,2V 314Ah 16KW,BMS125A до 32 parallel, CAN&RS485, IP65,6000Cycles,(465*915*245),118kg",
    "sup": "YugTorg",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 16,
    "hv": false,
    "price": {
@@ -5010,7 +5010,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1151,
+    "cash": 1054,
     "cur": "$"
    }
   },
@@ -5157,12 +5157,12 @@
    "cat": "inv",
    "model": "Deye SUN-15K-SG05LP3-EU-SM2",
    "sup": "Solarity",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 15,
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1935,
+    "cash": 1828,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -5227,7 +5227,7 @@
    "hv": true,
    "price": {
     "cash": 2581,
-    "vat": 3333,
+    "vat": 3118,
     "cur": "$"
    }
   },
@@ -5250,7 +5250,7 @@
    "hv": true,
    "price": {
     "cash": 4194,
-    "vat": 5054,
+    "vat": 4839,
     "cur": "$"
    }
   },
@@ -5264,7 +5264,7 @@
    "hv": true,
    "price": {
     "cash": 5484,
-    "vat": 6989,
+    "vat": 6774,
     "cur": "$"
    }
   },
@@ -6198,7 +6198,7 @@
    "cat": "inv",
    "model": "Deye SUN-8K-SG06LP1-EU-BM3 8 кВт 48 В 1 фаза WiFi",
    "sup": "Avtonomka",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 8,
    "ph": 1,
    "hv": false,
@@ -6243,19 +6243,6 @@
    "hv": false,
    "price": {
     "cash": 700,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Felicity IVAM6048P1G1 48В 6 кВт",
-   "sup": "Avtonomka",
-   "avail": "yes",
-   "kw": 6,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 500,
     "cur": "$"
    }
   },
@@ -6306,7 +6293,7 @@
    "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 1720,
+    "cash": 1690,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
@@ -6349,6 +6336,18 @@
   },
   {
    "cat": "bat",
+   "model": "Felicity FLS48100SG2 51.2V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 740,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Felicity FLB48206WG1-H 51.2V 206Ah LiFePO4, з підігрівом",
    "sup": "Avtonomka",
    "avail": "yes",
@@ -6379,7 +6378,7 @@
    "kwh": 11.78,
    "hv": false,
    "price": {
-    "cash": 1370,
+    "cash": 1360,
     "cur": "$"
    }
   },
