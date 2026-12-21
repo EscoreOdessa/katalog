@@ -3047,11 +3047,11 @@
    "cat": "bat",
    "model": "Акумуляторная батарея DEYE BOS-G PRO, LiFePO4, HV, 51.2v 100AH, 5.12kwh",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": 5.12,
    "hv": true,
    "price": {
-    "cash": 830,
+    "cash": 1075,
     "cur": "у.е.",
     "vat": 1075
    },
@@ -6216,7 +6216,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 320,
+    "cash": 300,
     "cur": "$"
    }
   },
@@ -6229,7 +6229,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 415,
+    "cash": 400,
     "cur": "$"
    }
   },
