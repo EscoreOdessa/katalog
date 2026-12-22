@@ -4227,7 +4227,7 @@
    "cat": "bat",
    "model": "Акумуляторна батарея SE-F16 С Deye (LiFePO4 51,2V 314Ah 16.0 kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 16,
    "hv": false,
    "price": {
@@ -4378,7 +4378,7 @@
    "cat": "inv",
    "model": "Гібридний інвертор SUN-6K-SG06LP1-EU-BM2 Deye WiFi (6 kW, 1 фаза, 2 MPPT, LV)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 6,
    "ph": 1,
    "hv": false,
@@ -4496,7 +4496,7 @@
    "price": {
     "cur": "$",
     "cash": 2280,
-    "vat": 2440
+    "vat": 2470
    }
   },
   {
