@@ -3306,7 +3306,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 750,
+    "cash": 740,
     "cur": "$"
    }
   },
@@ -3354,7 +3354,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1850,
+    "cash": 1820,
     "cur": "$"
    }
   },
@@ -3431,7 +3431,7 @@
    "cat": "inv",
    "model": "Deye SUN-30K-SG02HP3-EU-AM3 (30кВт/HV)",
    "sup": "Sakoenergy",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 30,
    "ph": 3,
    "hv": true
@@ -3440,7 +3440,7 @@
    "cat": "inv",
    "model": "Deye SUN-50K-SG01HP3-EU-BM4 (50кВт/HV)",
    "sup": "Sakoenergy",
-   "avail": "soon",
+   "avail": "yes",
    "kw": 50,
    "ph": 3,
    "hv": true
@@ -3549,7 +3549,7 @@
    "kwh": 5.12,
    "hv": false,
    "price": {
-    "cash": 750,
+    "cash": 740,
     "cur": "$"
    }
   },
@@ -3599,7 +3599,7 @@
    "kwh": 5,
    "hv": false,
    "price": {
-    "cash": 760,
+    "cash": 740,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
@@ -3608,13 +3608,9 @@
    "cat": "bat",
    "model": "Аккумуляторная батарея FelicityESS FLA48314-EU 48v 314Ah 16kwt",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "no",
    "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1700,
-    "cur": "$"
-   }
+   "hv": false
   },
   {
    "cat": "pan",
@@ -4097,12 +4093,11 @@
    "cat": "bat",
    "model": "Акумуляторна батарея BOS-GPack5.1 Deye (High-Voltage LiFePO4 51,2V 100Ah 5,12kWh)",
    "sup": "Price H",
-   "avail": "soon",
+   "avail": "yes",
    "kwh": 5.12,
    "hv": true,
    "price": {
     "cur": "$",
-    "cash": 750,
     "vat": 888
    },
    "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
@@ -4129,7 +4124,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 840
+    "cash": 840,
+    "vat": 995
    }
   },
   {
@@ -4141,7 +4137,8 @@
    "hv": false,
    "price": {
     "cur": "$",
-    "cash": 510
+    "cash": 510,
+    "vat": 615
    }
   },
   {
