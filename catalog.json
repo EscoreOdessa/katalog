@@ -3179,7 +3179,7 @@
    "cat": "bat",
    "model": "Акумуляторная батарея High-Voltage DEYE BOS-B-Pack16-A3 LiFePO4 HV, 51.2V 314Ah, 16.08KW/h, BMS180A, 6000 cycles, IP20, 795x526x274mm, 132kg",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": 16.08,
    "hv": true,
    "price": {
@@ -3206,7 +3206,7 @@
    "cat": "bat",
    "model": "Стойка Deye BOS-B-RACK&Accessories 19 дюймов под 15 батарей BOS-B+1 место под блок управления, 2150x1136x800mm (только комплектом с 8 АКБ) !!!",
    "sup": "YugTorg",
-   "avail": "no",
+   "avail": "yes",
    "kwh": null,
    "hv": true,
    "price": {
@@ -3287,14 +3287,10 @@
    "cat": "inv",
    "model": "Deye SUN-6K-SG05LP1-EU",
    "sup": "Sakoenergy",
-   "avail": "yes",
+   "avail": "no",
    "kw": 6,
    "ph": 1,
    "hv": false,
-   "price": {
-    "cash": 800,
-    "cur": "$"
-   },
    "ds": "https://drive.google.com/file/d/1Vf-VVprqHHqfJrGOZPIex6Wf6y4ccfRu/view?usp=sharing"
   },
   {
@@ -3434,7 +3430,11 @@
    "avail": "yes",
    "kw": 30,
    "ph": 3,
-   "hv": true
+   "hv": true,
+   "price": {
+    "cash": 2330,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -3443,7 +3443,11 @@
    "avail": "yes",
    "kw": 50,
    "ph": 3,
-   "hv": true
+   "hv": true,
+   "price": {
+    "cash": 3900,
+    "cur": "$"
+   }
   },
   {
    "cat": "inv",
@@ -3985,19 +3989,6 @@
    "hv": false,
    "price": {
     "cash": 1132,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Мережевий трифазний інвертор Deye SUN-50K-G04 (50 кВт)",
-   "sup": "Intersolar",
-   "avail": "yes",
-   "kw": 50,
-   "ph": 3,
-   "hv": false,
-   "price": {
-    "cash": 1400,
     "cur": "$"
    }
   },
@@ -6226,7 +6217,7 @@
    "ph": null,
    "hv": false,
    "price": {
-    "cash": 400,
+    "cash": 392,
     "cur": "$"
    }
   },
