@@ -107,16 +107,19 @@ function panelInfo(name, cells) { // watt (виправлено) + розмір 
 // Усе, що НЕ Deye і НЕ Felicity: зарядні станції, системи 2в1, АКБ, гібридні/автономні інвертори, комплекти.
 // kind: st (зарядна станція) | stx (батарея розширення до станції) | ess (система 2в1) | kit (комплект) | bat (АКБ) | inv (інвертор)
 // hint — назва розділу/категорії у прайсі постачальника (допомагає, коли в назві товару немає ключового слова).
-const APT_SKIP = /deye|felicity|мережев|сетев|on-?grid|grid-?tie|кабел|кабель|стійк|стойк|стелаж|шаф[аи]\b|\brack\b|\bPDU\b|control box|кріплен|креплен|затиск|запобіж|предохран|перемичк|конектор|разъ[её]м|адаптер|хаб\b|корпус|stick|dongle|wi-?fi[- ]?модул|модуль wi|реєстратор|регистратор|лічильн|счетчик|meter\b|датчик|трансформатор струму|електромобіл|электромобил|EV charg|тепловий насос|ячейк|\bcell\b|18650|li-?ion|монтажн|кронштейн|аксесуар|accessor|кришк|пакет допомоги|налаштуван|сонячн\S* панел|солнечн\S* панел|фотомодул|PV модул|контрол+ер\S* заряд|SmartSolar|BlueSolar|GX Touch|Cerbo|Ekrano|\bMK3\b|Lynx|MEGA-?fuse|\bANL\b|Battery Switch|\bATS\b|\bАВР\b|cable|\bhub\b|LV-?HUB|Primo\s*[\d.]+-\d|Symo\s*[\d.]+-\d|вогнегасник|генератор|оптимізатор|optimizer|щит для|перемикач|вимикач|реле напруги|розетк|таймер|енергометр|безперебійник для роутера/i;
+const APT_SKIP = /deye|felicity|мережев|сетев|on-?grid|grid-?tie|кабел|кабель|стійк|стойк|стелаж|шаф[аи]\b|\brack\b|\bPDU\b|control box|кріплен|креплен|затиск|запобіж|предохран|перемичк|конектор|разъ[её]м|адаптер|хаб\b|корпус|stick|dongle|wi-?fi[- ]?модул|модуль wi|реєстратор|регистратор|лічильн|счетчик|meter\b|датчик|трансформатор струму|електромобіл|электромобил|EV charg|тепловий насос|ячейк|\bcell\b|18650|li-?ion|монтажн|кронштейн|аксесуар|accessor|кришк|пакет допомоги|налаштуван|сонячн\S* панел|солнечн\S* панел|фотомодул|PV модул|контрол+ер\S* заряд|SmartSolar|BlueSolar|GX Touch|Cerbo|Ekrano|\bMK3\b|Lynx|MEGA-?fuse|\bANL\b|Battery Switch|\bATS\b|\bАВР\b|газонокос|газонокіс|lawn|MaXpeedingRods|cable|\bhub\b|LV-?HUB|Primo\s*[\d.]+-\d|Symo\s*[\d.]+-\d|вогнегасник|генератор|оптимізатор|optimizer|щит для|перемикач|вимикач|реле напруги|розетк|таймер|енергометр|безперебійник для роутера/i;
 // Позиція-аксесуар, якщо назва ПОЧИНАЄТЬСЯ з цих слів (BMS у середині назви — це частина АКБ/системи, не відкидаємо).
 const APT_SKIP_START = /^\s*(BMS|BDU|система (керув|управл)|блок (керув|управл|паралельн)|силовий блок|модуль|комплект (розширення|расширения|з'єднувальн|комунікаційн|для встановлення)|пристрій|набір|безпровідн|беспроводн|хаб|hub|корпус|панель|монтажн|аксесуар|кабель|wi-?fi)/i;
 function aptKind(name, hint) {
   const s = name || "", h = hint || "";
   if (APT_SKIP.test(s) || APT_SKIP_START.test(s)) return null;
+  const cyr = s.match(/[А-ЯІЇЄҐа-яіїєґ]/g) || [], up = s.match(/[А-ЯІЇЄҐ]/g) || [];
+  if (cyr.length >= 8 && up.length / cyr.length > 0.8) return null; // рядок-заголовок розділу («АКУМУЛЯТОРНІ БАТАРЕЇ…»)
+  if (/^\s*(гібридн\S*\s+|гибридн\S*\s+|автономн\S*\s+)?(високовольтн\S*\s+|высоковольтн\S*\s+|низьковольтн\S*\s+|низковольтн\S*\s+)?(інвертор|инвертор)/i.test(s)) return "inv"; // назва починається з «інвертор» — це інвертор, навіть якщо далі згадано АКБ
   const extBat = /дод(аткова|\.)?\s*(акум|батар)|дополнительн\S* (акк|бат)|розширенн|расширени|expansion|extra battery/i.test(s);
   const stBrand = /EcoFlow|Bluetti|Pecron|Allpowers|Fossibot|Aferiy|Oupes|VTOMAN|Ctolity|Allwei|IEETek|Anker|Jackery|Zendure|Optonica B\d|Alpha-?[iw]?-?ESS/i;
   if (extBat && (stBrand.test(s) || /станц|Oukitel|EP2000/i.test(s + " " + h))) return "stx"; // батарея розширення до станції — окремо від самих станцій
-  if (/2\s*в\s*1|all[\s-]*in[\s-]*one|систем\S* (накопич|зберіган|хранения)|балконн|Marstek|Venus[\s-]?E|Avocado|HBP19/i.test(s)) return "ess";
+  if (/2\s*в\s*1|all[\s-]*in[\s-]*one|систем\S* (накопич|зберіган|хранения)|балконн|Marstek|Venus[\s-]?E|Avocado|HBP19|HPC15-/i.test(s)) return "ess";
   if (/зарядн\S* станц|power ?station|портативн\S* (зарядн|станц|джерел|источник)|solar generator/i.test(s) || (stBrand.test(s) && !/інверт|инверт/i.test(s))) return "st";
   if (/^\s*комплект/i.test(s) && /інверт|инверт|батар|акум|АКБ|гібридн|гибридн|Reserva/i.test(s)) return "kit";
   if (/акумулят|аккумулят|батаре|АКБ|LiFePO|battery|\bUS\d{4}|Pylontech|Pilontech|Dyness\s*(D?L\d|Stack|Powerbrick|Power Haus)|Fidus|Reserva|LUNA2000-\d+-E|Li-?Sun|LP1\d-|LP28-|LB-16|\bCQ\d|\bEP6\b|Mira6|IntelliHouse|FlexCore-ID-BAT|MANA \d|BYD\s*LV|JC-LB|DHN-|\d+(?:[.,]\d+)?\s*[VВ]\s*\d+\s*(?:A|А)[hчГ]|\d+\s*ah\b.{0,20}\d+(?:[.,]\d)?\s*V/i.test(s)) return "bat";
@@ -137,35 +140,47 @@ function aptParams(name, kind) {
   let kw = null, kwh = null, volt = null, ph = null, m;
   // --- ємність ---
   if ((m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:кВт[\s·*\-]*(?:год|ч)|kwh)/i))) kwh = nn(m[1]);
-  else if ((m = s.match(/(\d{3,5}(?:[.,]\d+)?)\s*(?:wh\b|вт[\s·*\-]*(?:год|ч)|втг|втч)/i))) kwh = nn(m[1]) / 1000;
+  else if ((m = s.match(/(\d{3,5}(?:[.,]\d+)?)\s*(?:wh\b|wt\/?h\b|вт[\s·*\-]*(?:год|ч)|втг|втч)/i))) kwh = nn(m[1]) / 1000;
+  else if ((m = s.match(/(\d{3,5})\s*W\s*(?:АКБ|акумулят|аккумулят|battery)/i))) kwh = nn(m[1]) / 1000; // «5024W АКБ» = ємність
   else if (kind === "bat" && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:kwt|kw|квт)(?![a-zа-я])/i))) kwh = nn(m[1]); // «16kwt» у АКБ = кВт·год
+  else if (kind === "ess" && (m = s.match(/\((\d+(?:[.,]\d+)?)\s*kwt\)/i))) kwh = nn(m[1]); // Sakoenergy: «Marstek venus X (10kwt)» = ємність
   if (kwh == null) {
     const vm = s.match(/(\d+(?:[.,]\d+)?)\s*[VВ](?![A-Za-zА-Яа-я\d])/), am = s.match(/(\d+(?:[.,]\d+)?)\s*(?:ah|а·?год|а[чh]|ач)(?![a-zа-я])/i);
     if (vm && am) kwh = Math.round(nn(vm[1]) * nn(am[1])) / 1000;
   }
   if (kwh == null && (m = s.match(/Alpha-?[iw]?-?ESS\D*(\d{3,4})\s*\/\s*(\d{3,5})/i))) { kw = nn(m[1]) / 1000; kwh = nn(m[2]) / 1000; } // Sako Alpha «300/1000W» = вихід Вт / ємність Вт·год
   if (kwh == null && (m = s.match(/Reserva\s*(?:Pro\s*)?(\d+(?:[.,]\d)?)/i))) kwh = nn(m[1]);
+  if (kwh == null && kind === "ess" && (m = s.match(/Hiconics.*?(\d+)\s*kW\s*\+/i))) kwh = nn(m[1]); // «Hiconics MIDEA 10kW+ 6kW» = 10 кВт·год АКБ + інвертор 6 кВт
   // --- потужність ---
   if (kind !== "bat") {
+    const s0 = s;
+    { const s = s0.replace(/\(\d+(?:[.,]\d+)?\s*kwt\)/ig, ""); // у системах 2в1 «(Nkwt)» — ємність, не потужність
+    if ((m = s.match(/(\d{3,5})\s*(?:\(\s*max\s*\d+\s*\)\s*)?W\s*\/\s*[\d.,]+\s*Wh/i))) kw = nn(m[1]) / 1000; // станції: «2400(max4800)W/2048Wh» = номінал
     const vic = s.match(/(?:MultiPlus|Quattro|EasySolar|Multi RS|Phoenix)[^\d]*(\d{2})\/(\d+k\d|\d+k|\d{3,5})(?:\/|\b)/i);
     if (vic) { kw = VICTRON_KW[vic[2].toLowerCase()] ?? (/k/i.test(vic[2]) ? null : nn(vic[2]) * 0.8 / 1000); volt = vic[1]; }
-    if (kw == null && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:кВт|kw|квт|kwt)(?!\s*[·*\-]?\s*(?:год|ч(?![а-я])|h(?![a-z])))/i))) kw = nn(m[1]);
+    if (kw == null && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:кВт|kw|квт|kwt)(?!\s*[·*\-]?\s*(?:год|ч(?![а-я])|h(?![a-z])))/i)) && nn(m[1]) <= 200) kw = nn(m[1]);
+    if (kw == null && (m = s.match(/Quattro\s*48(5000|8000|10000|15000)/i))) kw = VICTRON_KW[m[1]]; // у прайсі без слешів: «Quattro 4815000200-100100»
     if (kw == null && (m = s.match(/(?:PV1[89]|PH1[19]|MPS)-(\d{2,3})(12|24|48)(?![\d.])/i))) { kw = nn(m[1]) / 10; volt = volt || m[2]; } // Must PV18-3224 = 3,2 кВт / 24 В
     if (kw == null && (m = s.match(/JC(\d{2,3})(048|024)/i))) { kw = nn(m[1]) / 10; volt = volt || "48"; }
     if (kw == null && (m = s.match(/(?:EH1P|EH3P|HYD |SNA|KH|H1-|P3-(?:Pro-)?|HIS-|HIT-|D)(\d+(?:\.\d)?)K?/i)) && /K|KH|P3-|SNA|HYD/i.test(m[0] + s.slice(m.index + m[0].length, m.index + m[0].length + 2))) kw = nn(m[1]) > 100 ? nn(m[1]) / 1000 : nn(m[1]);
     if (kw == null && (m = s.match(/(?:H1-|P3-(?:Pro-)?|GEN24\s*|Verto\s*)(\d+(?:\.\d)?)/i))) kw = nn(m[1]);
     if (kw == null && (m = s.match(/(\d+(?:[.,]\d+)?)\s*k(?=P\b|L\d|TL|-|[^a-zа-я]|$)/i))) kw = nn(m[1]);
-    if (kw == null && (m = s.match(/(\d{3,5})\s*(?:w|вт)(?![a-zа-я·*\-]*(?:h|год|ч))/i))) kw = nn(m[1]) / 1000;
+    if (kw == null && (m = s.match(/(\d{3,5})\s*(?:w|вт)(?!t)(?![a-zа-я·*\-]*(?:h|год|ч))(?!\s*(?:АКБ|акумулят|аккумулят))/i))) kw = nn(m[1]) / 1000;
+    if (kw == null && (m = s.match(/(\d{3,5})\s*VA\b/i))) kw = Math.round(nn(m[1]) * 0.8) / 1000; // лише ВА — ≈0,8 від ВА
     if (kw != null && (kw <= 0 || kw > 200)) kw = null;
+    }
   }
   // --- напруга АКБ ---
-  if (/\bHV\b|high[- ]?voltage|високовольт|высоковольт|Reserva|LUNA2000|BTS 5K|Stack(100|280|314)|\bEP6\b|Mira6|\bCQ\d|FlexCore|HP3|SG0\dHP|-H\b|S6-EH3P\d+K-H|SUN2000|HYD \d+KTL|\bP3-|\bH1-|SUN-20-PD|Multi HS19|Hiconics/i.test(s)) volt = "hv";
+  if (/низьковольт|низковольт|low[- ]?voltage/i.test(s)) volt = "48";
+  if (!volt && /\bHV\b|high[- ]?voltage|високовольт|высоковольт|Reserva|LUNA2000|BTS 5K|Stack(100|280|314)|\bEP6\b|Mira6|\bCQ\d|FlexCore|HP3|SG0\dHP|-H\b|S6-EH3P\d+K-H|SUN2000|HYD \d+KTL|\bP3-|\bH1-|SUN-20-PD|Multi HS19|Hiconics/i.test(s)) volt = "hv";
   if (!volt && (kind === "inv" || kind === "ess") && /LuxPower|SNA\s?\d|SNA2|Dyness D\d|HIS-\d|HIT-\d|JC\d{3}48|-L-PLUS|NV-YD-L|\bLV\b/i.test(s)) volt = "48";
+  if (!volt && (m = s.match(/(?<![\d.,])(12[.,]8|25[.,]6|51[.,]2|12|24|48)\s*(?:[VВ]|VDC)(?![A-Za-zА-Яа-я\d])|(?<![\d.,])(12|24|48)VDC/))) volt = m[1] || m[2];
   if (!volt) for (const mm of s.matchAll(/(\d{2,3}(?:[.,]\d)?)\s*[VВ](?![A-Za-zА-Яа-я\d])/g)) { const v = nn(mm[1]); if (v === 220 || v === 230 || v === 240 || v > 1000) continue; volt = String(Math.round(v)); break; }
   if (!volt && (m = s.match(/HBP19-\d{2}(12|24|48)|[-\s](12|24|48)(?:V|В)?(?![\d.,kKкК])/))) volt = m[1] || m[2];
   if (!volt && (m = s.match(/(?:^|[^\d.])(12|24|48)\s*[VВ]/i))) volt = m[1];
   if (!volt && kind === "inv" && /\bLV\b|-L-|NV-YD-L/i.test(s)) volt = "48";
-  if (volt && volt !== "hv") { const v = Number(volt); volt = v <= 14 ? "12" : v <= 30 ? "24" : v <= 60 ? "48" : "hv"; }
+  if (!volt && kind === "bat" && kwh && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:ah|а·?год|а[чh]|ач)(?![a-zа-я])/i))) volt = String(Math.round(kwh * 1000 / nn(m[1]))); // напруга = ємність ÷ А·год
+  if (volt && volt !== "hv") { const v = Number(String(volt).replace(",", ".")); volt = v <= 14 ? "12" : v <= 30 ? "24" : v <= 60 ? "48" : "hv"; }
   // --- фази ---
   if (kind === "inv" || kind === "ess" || kind === "kit") ph = /3\s*ф|трифаз|трехфаз|триф|3 фаз|3PH|EH3P|P3-|HP3|LP3|HIT-|MAP0|Multi HS19|three/i.test(s) ? 3 : 1;
   return { kw, kwh: kwh != null ? Math.round(kwh * 1000) / 1000 : null, volt, ph };
@@ -174,13 +189,13 @@ function aptParams(name, kind) {
 const APT_FIX = [
   [/Pecron\s*E1000LFP/i, { kw: 1.8, kwh: 1.024 }], [/Pecron\s*E1500LFP/i, { kw: 2.2, kwh: 1.536 }],
   [/Pecron\s*E2400LFP/i, { kw: 2.4, kwh: 2.048 }], [/Pecron\s*E3800LFP/i, { kw: 4.2, kwh: 3.84 }],
-  [/Marstek|Venus[\s-]?E/i, { kw: 2.5, kwh: 5.12, volt: "48" }],
+  [/Venus[\s-]?E\s*(?:3\.0|MST-BIE5|5[.,]12)|Venus-E\s*5[.,]12/i, { kw: 2.5, kwh: 5.12, volt: "48" }], // Marstek Venus E 5,12 кВт·год; Mini / X — за назвою
   [/EcoFlow\s*Delta\s*3\s*1500/i, { kw: 1.8, kwh: 1.536 }], [/EcoFlow\s*Delta\s*[23](?!\s*\d{3})/i, { kw: 1.8, kwh: 1.024 }],
   [/US5000/i, { kwh: 4.8, volt: "48" }], [/US2000C/i, { kwh: 2.4, volt: "48" }], [/US3000/i, { kwh: 3.55, volt: "48" }],
   [/\bEP6\b|Mira6/i, { kwh: 5.76, volt: "hv" }], [/\bCQ7/i, { kwh: 7.02, volt: "hv" }], [/\bCQ16/i, { kwh: 16.07, volt: "hv" }],
   [/Avocado|P100E?-\d+-H/i, { kwh: 10.24 }], [/LB-16D/i, { kwh: 16.08, volt: "48" }],
-  [/Hiconics.*5kW.*LiFePo/i, { kwh: 5, kw: null, volt: "hv" }],
-  [/MANA 16/i, { kwh: 16.08, volt: "48" }], [/FB-L-16/i, { kwh: 16.08, volt: "48" }], [/FB-L-5\.12/i, { kwh: 5.12, volt: "48" }], [/Hiconics.*10kW\s*\+\s*6kW/i, { kw: 6, kwh: 10, volt: "hv" }], [/JC-LB5KWH/i, { kwh: 5.12, volt: "48" }], [/JC-LB16KWH/i, { kwh: 16.08, volt: "48" }],
+  [/Hiconics(?!.*\+).*(?<!\d)5kW.*LiFePo/i, { kwh: 5, kw: null, volt: "hv" }],
+  [/MANA 16/i, { kwh: 16.08, volt: "48" }], [/FB-L-16/i, { kwh: 16.08, volt: "48" }], [/FB-L-5\.12/i, { kwh: 5.12, volt: "48" }], [/Hiconics.*(\d+)kW\s*\+\s*6kW/i, { kw: 6, volt: "hv" }], [/JC-LB5KWH/i, { kwh: 5.12, volt: "48" }], [/JC-LB16KWH/i, { kwh: 16.08, volt: "48" }],
 ];
 function aptItem(name, hint) {
   if (!/\d/.test(name || "")) return null; // рядки-заголовки розділів (без жодної цифри) — не товар
@@ -190,6 +205,8 @@ function aptItem(name, hint) {
   if ((kind === "bat" || kind === "stx") && (p.kwh == null || p.kwh < 1)) return null;      // АКБ без ємності в назві (аксесуари) і дрібні (ДБЖ) не беремо
   if ((kind === "ess" || kind === "bat") && p.kwh != null && p.kwh > 60) return null; // комерційні BESS
   if (kind === "inv" && p.kw != null && p.kw > 25) return null;       // >25 кВт — комерційні
+  if (kind === "st" || kind === "stx") p.volt = null;                 // напруга всередині станції покупцю не потрібна
+  if (kind === "stx") p.kw = null;                                      // батарея розширення — без власної потужності
   return { cat: "apt", kind, model: name, kw: p.kw, kwh: p.kwh, volt: p.volt, ph: kind === "bat" || kind === "st" || kind === "stx" ? null : p.ph };
 }
 // Ручні позиції без прайсу постачальника (додані Anna). Ціна — роздрібна з сайту.
@@ -544,7 +561,7 @@ async function sheets() {
         // 3) «Квартири / резерв»: не Deye/Felicity — станції, 2в1, АКБ, інвертори інших брендів
         let apt = null;
         if (!cat) {
-          let cand = ""; for (const c of cells) { const cc = normCell(c); if (/[a-zа-яіїєґ]/i.test(cc) && cc.length > cand.length) cand = cc; }
+          let cand = ""; for (const c of cells) { const cc = normCell(c); if (/[a-zа-яіїєґ]/i.test(cc) && !/^https?:/i.test(cc) && cc.length > cand.length) cand = cc; } // посилання (helius) — не назва
           if (cand.length >= 6 && !/бренд|модель|наявність|прайс|найменування/i.test(cand)) {
             let name = cand;
             const sb = (section.match(/\b(Victron Energy|Victron|Pylontech)\b/i) || [])[1]; // Solarity: бренд лише в рядку-розділі
