@@ -19,7 +19,7 @@ const stripTags = (s) => (s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, "
 function normAvail(t) {
   const s = (t || "").toLowerCase();
   if (/нет наличия|немає в наявн|розпрод|закінч/.test(s)) return "no";
-  if (/очіку|ожида|в производстве|у резерв|передзамов|під замов|\d{1,2}[.\-/]\d{1,2}/.test(s)) return "soon";
+  if (/очіку|ожида|в производстве|у резерв|передзамов|під замов|принима|в дороз|\d{1,2}[.\-/]\d{1,2}/.test(s)) return "soon";
   if (/є в наявн|в наявн|в наличии|\+/.test(s)) return "yes";
   return "no";
 }
@@ -38,7 +38,8 @@ function classify(name) {
   // Панелі: за ключовим словом (у т.ч. «фотоелектричний модуль») АБО за латинським брендом (на нормалізованому sB).
   // «PV модуль …» — лише на ПОЧАТКУ назви (Atmo), бо кріплення пишуть «комплект кріплення 1 PV модуля».
   if (/(сонячн(а|у) панел|солнечн(ая|ую) панел|фотомодул|фотоелектричн|фотоэлектрич)/i.test(s) || /^\s*PV[\s-]*модул/i.test(s) ||
-      /\b(Longi|Jinko|JA Solar|Canadian|Risen|Trina|Tongwei|ReneSola|Luxen|Sunerise|Solitek|AIKO|Astronergy)\b/i.test(sB)) return "pan";
+      (/\b(Longi|Jinko|JA Solar|Canadian|Risen|Trina|Tongwei|ReneSola|Luxen|Sunerise|Solitek|AIKO|Astronergy)\b/i.test(sB) &&
+       !/акумул|аккумул|батаре|інверт|инверт|LiFePO|система|систем[иы]|станц/i.test(s))) return "pan"; // бренд Sunerise робить і АКБ/інвертори
   return null;
 }
 function parseInverter(name) {
@@ -102,6 +103,101 @@ function panelInfo(name, cells) { // watt (виправлено) + розмір 
   if (!d && cells) for (const c of cells) { d = parseDim(c); if (d) break; } // напр. колонка «Розмір» у таблиці
   return { watt, dim: d ? d.dim : null, len: d ? d.len : null, size: panelSize(d ? d.len : null, watt) };
 }
+// ---------- Група «Квартири / резерв» (cat: "apt") ----------
+// Усе, що НЕ Deye і НЕ Felicity: зарядні станції, системи 2в1, АКБ, гібридні/автономні інвертори, комплекти.
+// kind: st (зарядна станція) | stx (батарея розширення до станції) | ess (система 2в1) | kit (комплект) | bat (АКБ) | inv (інвертор)
+// hint — назва розділу/категорії у прайсі постачальника (допомагає, коли в назві товару немає ключового слова).
+const APT_SKIP = /deye|felicity|мережев|сетев|on-?grid|grid-?tie|кабел|кабель|стійк|стойк|стелаж|шаф[аи]\b|\brack\b|\bPDU\b|control box|кріплен|креплен|затиск|запобіж|предохран|перемичк|конектор|разъ[её]м|адаптер|хаб\b|корпус|stick|dongle|wi-?fi[- ]?модул|модуль wi|реєстратор|регистратор|лічильн|счетчик|meter\b|датчик|трансформатор струму|електромобіл|электромобил|EV charg|тепловий насос|ячейк|\bcell\b|18650|li-?ion|монтажн|кронштейн|аксесуар|accessor|кришк|пакет допомоги|налаштуван|сонячн\S* панел|солнечн\S* панел|фотомодул|PV модул|контрол+ер\S* заряд|SmartSolar|BlueSolar|GX Touch|Cerbo|Ekrano|\bMK3\b|Lynx|MEGA-?fuse|\bANL\b|Battery Switch|\bATS\b|\bАВР\b|cable|\bhub\b|LV-?HUB|Primo\s*[\d.]+-\d|Symo\s*[\d.]+-\d|вогнегасник|генератор|оптимізатор|optimizer|щит для|перемикач|вимикач|реле напруги|розетк|таймер|енергометр|безперебійник для роутера/i;
+// Позиція-аксесуар, якщо назва ПОЧИНАЄТЬСЯ з цих слів (BMS у середині назви — це частина АКБ/системи, не відкидаємо).
+const APT_SKIP_START = /^\s*(BMS|BDU|система (керув|управл)|блок (керув|управл|паралельн)|силовий блок|модуль|комплект (розширення|расширения|з'єднувальн|комунікаційн|для встановлення)|пристрій|набір|безпровідн|беспроводн|хаб|hub|корпус|панель|монтажн|аксесуар|кабель|wi-?fi)/i;
+function aptKind(name, hint) {
+  const s = name || "", h = hint || "";
+  if (APT_SKIP.test(s) || APT_SKIP_START.test(s)) return null;
+  const extBat = /дод(аткова|\.)?\s*(акум|батар)|дополнительн\S* (акк|бат)|розширенн|расширени|expansion|extra battery/i.test(s);
+  const stBrand = /EcoFlow|Bluetti|Pecron|Allpowers|Fossibot|Aferiy|Oupes|VTOMAN|Ctolity|Allwei|IEETek|Anker|Jackery|Zendure|Optonica B\d|Alpha-?[iw]?-?ESS/i;
+  if (extBat && (stBrand.test(s) || /станц|Oukitel|EP2000/i.test(s + " " + h))) return "stx"; // батарея розширення до станції — окремо від самих станцій
+  if (/2\s*в\s*1|all[\s-]*in[\s-]*one|систем\S* (накопич|зберіган|хранения)|балконн|Marstek|Venus[\s-]?E|Avocado|HBP19/i.test(s)) return "ess";
+  if (/зарядн\S* станц|power ?station|портативн\S* (зарядн|станц|джерел|источник)|solar generator/i.test(s) || (stBrand.test(s) && !/інверт|инверт/i.test(s))) return "st";
+  if (/^\s*комплект/i.test(s) && /інверт|инверт|батар|акум|АКБ|гібридн|гибридн|Reserva/i.test(s)) return "kit";
+  if (/акумулят|аккумулят|батаре|АКБ|LiFePO|battery|\bUS\d{4}|Pylontech|Pilontech|Dyness\s*(D?L\d|Stack|Powerbrick|Power Haus)|Fidus|Reserva|LUNA2000-\d+-E|Li-?Sun|LP1\d-|LP28-|LB-16|\bCQ\d|\bEP6\b|Mira6|IntelliHouse|FlexCore-ID-BAT|MANA \d|BYD\s*LV|JC-LB|DHN-|\d+(?:[.,]\d+)?\s*[VВ]\s*\d+\s*(?:A|А)[hчГ]|\d+\s*ah\b.{0,20}\d+(?:[.,]\d)?\s*V/i.test(s)) return "bat";
+  if (/інверт|инверт|inverter|MultiPlus|Quattro|EasySolar|Phoenix \d|Multi RS|Multi HS|Sunpolo|Sunon|\bPV1[89]-|\bPH1[19]-|\bSNA\s?\d|SNA2|HYD \d|S6-EH|\bH1-\d|\bKH\d|\bP3-|RTSWm|SUN2000-\d+K-(LC0|MAP0|L1)|HIS-\d|HIT-\d|D\d\.0K-LS|BRZ-SOLAR|CV-PS-|ANJ-|ORB-|VP\d{4}|XLS-\d|TT-NEW|JC\d{5}JMH|SUN-20-PD|Europower|XLS-\d|NTP\d|EMAX|TOMMATECH|Afore|Isuna|Sinexcel|HGM-\d|Hiconics.*HYBRID|ORBUS|Axpert VP|PH11-/i.test(s)) return "inv";
+  // Фолбек за назвою розділу — лише якщо в назві товару є відповідна величина (щоб не зачепити аксесуари розділу).
+  const hasWh = /\d\s*(wh|вт[\s·*\-]*(год|ч)|втг|втч|kwh|кВт[\s·*\-]*(год|ч))/i.test(s), hasW = /\d\s*(w\b|вт|kw|квт|va\b|ва\b)|\/\d{3,5}\//i.test(s), hasAh = /\d\s*(ah|а[чh]|а·?год)/i.test(s);
+  if (/станц/i.test(h) && hasWh) return "st";
+  if (/2\s*в\s*1|накопич|зберіган/i.test(h) && hasWh) return "ess";
+  if (/акумул|аккумул|батаре/i.test(h) && (hasWh || hasAh)) return "bat";
+  if (/інверт|инверт|victron/i.test(h) && hasW) return "inv";
+  return null;
+}
+const nn = (x) => Number(String(x).replace(",", "."));
+// Victron: «48/5000/70-50» — друге число = ВА; номінал у кВт за даташитами (≈0,8 від ВА).
+const VICTRON_KW = { "800": 0.7, "1200": 1.0, "1600": 1.3, "2000": 1.6, "3000": 2.4, "4k5": 4, "5000": 4, "6000": 5, "6k5": 5.5, "8000": 6.5, "10000": 8, "15000": 12, "20k": 16 };
+function aptParams(name, kind) {
+  const s = name || "";
+  let kw = null, kwh = null, volt = null, ph = null, m;
+  // --- ємність ---
+  if ((m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:кВт[\s·*\-]*(?:год|ч)|kwh)/i))) kwh = nn(m[1]);
+  else if ((m = s.match(/(\d{3,5}(?:[.,]\d+)?)\s*(?:wh\b|вт[\s·*\-]*(?:год|ч)|втг|втч)/i))) kwh = nn(m[1]) / 1000;
+  else if (kind === "bat" && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:kwt|kw|квт)(?![a-zа-я])/i))) kwh = nn(m[1]); // «16kwt» у АКБ = кВт·год
+  if (kwh == null) {
+    const vm = s.match(/(\d+(?:[.,]\d+)?)\s*[VВ](?![A-Za-zА-Яа-я\d])/), am = s.match(/(\d+(?:[.,]\d+)?)\s*(?:ah|а·?год|а[чh]|ач)(?![a-zа-я])/i);
+    if (vm && am) kwh = Math.round(nn(vm[1]) * nn(am[1])) / 1000;
+  }
+  if (kwh == null && (m = s.match(/Alpha-?[iw]?-?ESS\D*(\d{3,4})\s*\/\s*(\d{3,5})/i))) { kw = nn(m[1]) / 1000; kwh = nn(m[2]) / 1000; } // Sako Alpha «300/1000W» = вихід Вт / ємність Вт·год
+  if (kwh == null && (m = s.match(/Reserva\s*(?:Pro\s*)?(\d+(?:[.,]\d)?)/i))) kwh = nn(m[1]);
+  // --- потужність ---
+  if (kind !== "bat") {
+    const vic = s.match(/(?:MultiPlus|Quattro|EasySolar|Multi RS|Phoenix)[^\d]*(\d{2})\/(\d+k\d|\d+k|\d{3,5})(?:\/|\b)/i);
+    if (vic) { kw = VICTRON_KW[vic[2].toLowerCase()] ?? (/k/i.test(vic[2]) ? null : nn(vic[2]) * 0.8 / 1000); volt = vic[1]; }
+    if (kw == null && (m = s.match(/(\d+(?:[.,]\d+)?)\s*(?:кВт|kw|квт|kwt)(?!\s*[·*\-]?\s*(?:год|ч(?![а-я])|h(?![a-z])))/i))) kw = nn(m[1]);
+    if (kw == null && (m = s.match(/(?:PV1[89]|PH1[19]|MPS)-(\d{2,3})(12|24|48)(?![\d.])/i))) { kw = nn(m[1]) / 10; volt = volt || m[2]; } // Must PV18-3224 = 3,2 кВт / 24 В
+    if (kw == null && (m = s.match(/JC(\d{2,3})(048|024)/i))) { kw = nn(m[1]) / 10; volt = volt || "48"; }
+    if (kw == null && (m = s.match(/(?:EH1P|EH3P|HYD |SNA|KH|H1-|P3-(?:Pro-)?|HIS-|HIT-|D)(\d+(?:\.\d)?)K?/i)) && /K|KH|P3-|SNA|HYD/i.test(m[0] + s.slice(m.index + m[0].length, m.index + m[0].length + 2))) kw = nn(m[1]) > 100 ? nn(m[1]) / 1000 : nn(m[1]);
+    if (kw == null && (m = s.match(/(?:H1-|P3-(?:Pro-)?|GEN24\s*|Verto\s*)(\d+(?:\.\d)?)/i))) kw = nn(m[1]);
+    if (kw == null && (m = s.match(/(\d+(?:[.,]\d+)?)\s*k(?=P\b|L\d|TL|-|[^a-zа-я]|$)/i))) kw = nn(m[1]);
+    if (kw == null && (m = s.match(/(\d{3,5})\s*(?:w|вт)(?![a-zа-я·*\-]*(?:h|год|ч))/i))) kw = nn(m[1]) / 1000;
+    if (kw != null && (kw <= 0 || kw > 200)) kw = null;
+  }
+  // --- напруга АКБ ---
+  if (/\bHV\b|high[- ]?voltage|високовольт|высоковольт|Reserva|LUNA2000|BTS 5K|Stack(100|280|314)|\bEP6\b|Mira6|\bCQ\d|FlexCore|HP3|SG0\dHP|-H\b|S6-EH3P\d+K-H|SUN2000|HYD \d+KTL|\bP3-|\bH1-|SUN-20-PD|Multi HS19|Hiconics/i.test(s)) volt = "hv";
+  if (!volt && (kind === "inv" || kind === "ess") && /LuxPower|SNA\s?\d|SNA2|Dyness D\d|HIS-\d|HIT-\d|JC\d{3}48|-L-PLUS|NV-YD-L|\bLV\b/i.test(s)) volt = "48";
+  if (!volt) for (const mm of s.matchAll(/(\d{2,3}(?:[.,]\d)?)\s*[VВ](?![A-Za-zА-Яа-я\d])/g)) { const v = nn(mm[1]); if (v === 220 || v === 230 || v === 240 || v > 1000) continue; volt = String(Math.round(v)); break; }
+  if (!volt && (m = s.match(/HBP19-\d{2}(12|24|48)|[-\s](12|24|48)(?:V|В)?(?![\d.,kKкК])/))) volt = m[1] || m[2];
+  if (!volt && (m = s.match(/(?:^|[^\d.])(12|24|48)\s*[VВ]/i))) volt = m[1];
+  if (!volt && kind === "inv" && /\bLV\b|-L-|NV-YD-L/i.test(s)) volt = "48";
+  if (volt && volt !== "hv") { const v = Number(volt); volt = v <= 14 ? "12" : v <= 30 ? "24" : v <= 60 ? "48" : "hv"; }
+  // --- фази ---
+  if (kind === "inv" || kind === "ess" || kind === "kit") ph = /3\s*ф|трифаз|трехфаз|триф|3 фаз|3PH|EH3P|P3-|HP3|LP3|HIT-|MAP0|Multi HS19|three/i.test(s) ? 3 : 1;
+  return { kw, kwh: kwh != null ? Math.round(kwh * 1000) / 1000 : null, volt, ph };
+}
+// Довідник поправок: де назва в прайсі неповна або хибна (звірено з виробником / магазинами 30.10.2026).
+const APT_FIX = [
+  [/Pecron\s*E1000LFP/i, { kw: 1.8, kwh: 1.024 }], [/Pecron\s*E1500LFP/i, { kw: 2.2, kwh: 1.536 }],
+  [/Pecron\s*E2400LFP/i, { kw: 2.4, kwh: 2.048 }], [/Pecron\s*E3800LFP/i, { kw: 4.2, kwh: 3.84 }],
+  [/Marstek|Venus[\s-]?E/i, { kw: 2.5, kwh: 5.12, volt: "48" }],
+  [/EcoFlow\s*Delta\s*3\s*1500/i, { kw: 1.8, kwh: 1.536 }], [/EcoFlow\s*Delta\s*[23](?!\s*\d{3})/i, { kw: 1.8, kwh: 1.024 }],
+  [/US5000/i, { kwh: 4.8, volt: "48" }], [/US2000C/i, { kwh: 2.4, volt: "48" }], [/US3000/i, { kwh: 3.55, volt: "48" }],
+  [/\bEP6\b|Mira6/i, { kwh: 5.76, volt: "hv" }], [/\bCQ7/i, { kwh: 7.02, volt: "hv" }], [/\bCQ16/i, { kwh: 16.07, volt: "hv" }],
+  [/Avocado|P100E?-\d+-H/i, { kwh: 10.24 }], [/LB-16D/i, { kwh: 16.08, volt: "48" }],
+  [/Hiconics.*5kW.*LiFePo/i, { kwh: 5, kw: null, volt: "hv" }],
+  [/MANA 16/i, { kwh: 16.08, volt: "48" }], [/FB-L-16/i, { kwh: 16.08, volt: "48" }], [/FB-L-5\.12/i, { kwh: 5.12, volt: "48" }], [/Hiconics.*10kW\s*\+\s*6kW/i, { kw: 6, kwh: 10, volt: "hv" }], [/JC-LB5KWH/i, { kwh: 5.12, volt: "48" }], [/JC-LB16KWH/i, { kwh: 16.08, volt: "48" }],
+];
+function aptItem(name, hint) {
+  if (!/\d/.test(name || "")) return null; // рядки-заголовки розділів (без жодної цифри) — не товар
+  const kind = aptKind(name, hint); if (!kind) return null;
+  const p = aptParams(name, kind);
+  for (const [re, fix] of APT_FIX) if (re.test(name)) { Object.assign(p, fix); break; }
+  if ((kind === "bat" || kind === "stx") && (p.kwh == null || p.kwh < 1)) return null;      // АКБ без ємності в назві (аксесуари) і дрібні (ДБЖ) не беремо
+  if ((kind === "ess" || kind === "bat") && p.kwh != null && p.kwh > 60) return null; // комерційні BESS
+  if (kind === "inv" && p.kw != null && p.kw > 25) return null;       // >25 кВт — комерційні
+  return { cat: "apt", kind, model: name, kw: p.kw, kwh: p.kwh, volt: p.volt, ph: kind === "bat" || kind === "st" || kind === "stx" ? null : p.ph };
+}
+// Ручні позиції без прайсу постачальника (додані Anna). Ціна — роздрібна з сайту.
+const MANUAL_APT = [
+  { cat: "apt", kind: "kit", model: "Комплект: інвертор INVT BD5KTL-LL1 5 кВт + батарея INVT GRP5.12", sup: "energytrust.net.ua", avail: "soon", kw: 5, kwh: 5.12, volt: "48", ph: 1, price: { cash: 69120, cur: "грн" }, url: "https://energytrust.net.ua/product/komplekt-invt-5kw-invt-5-12kwh/" },
+  { cat: "apt", kind: "kit", model: "Комплект: інвертор Zonergy Venus 5000S 5 кВт + батарея Limestone 5H-P", sup: "energytrust.net.ua", avail: "yes", kw: 5, kwh: 5.12, volt: "48", ph: 1, price: { cash: 75330, cur: "грн" }, url: "https://energytrust.net.ua/product/komplekt-zonergy-5kw-limestone-5-12kwh/" },
+];
+
 function panelBrand(name) { const b = (name || "").replace(/[іІ]/g, "i").replace(/[їЇ]/g, "i").match(/\b(Longi|Jinko|JA Solar|JA|Canadian|Risen|Trina|Tongwei|ReneSola|Luxen|Sunerise|Solitek)\b/i); return b ? b[1] : null; }
 const D = (id) => "https://drive.google.com/file/d/" + id + "/view";
 function datasheetFor(it) {
@@ -115,6 +211,12 @@ function datasheetFor(it) {
 // ---------- YugTorg (OpenCart, HTML, класи name_good/warehouse) ----------
 const YUG_BASE = "https://b2b.yugtorg.com/index.php?route=product/category&category_id=";
 const YUG_CATS = [38429, 36851, 32360, 44908, 37262, 30211, 38559, 38558, 31271, 38584];
+// Розділи YugTorg для вкладки «Квартири / резерв» (не Deye/Felicity). Підказка = тип розділу.
+const YUG_APT_CATS = [
+  ...[48995, 48914, 48913, 46624, 47276, 16886, 29205, 45569, 28688, 48907, 28640, 13676, 11948, 12147, 44577].map((c) => [c, "інвертори"]),
+  ...[10465, 37255, 32857, 38752, 11917, 1977, 37499, 45755, 45048, 45754, 45756, 38417, 39618, 45526, 46134, 39617, 14107, 44597, 36828, 29727, 38562, 48131, 49002].map((c) => [c, "акумулятори"]),
+  ...[28127, 44697, 45463, 46130, 46131, 44910, 48951, 46132, 45621, 33635, 38851, 38316, 39292, 44655, 44014, 38055, 44677, 26517, 7208, 33671, 46251, 28128, 29162].map((c) => [c, "зарядні станції"]),
+];
 // Індекси цінових колонок за шапкою таблиці: СПЕЦ = готівка, «цена у.е.» = ПДВ.
 function yugHeaderCols(html) {
   const hr = html.split(/<tr[\s>]/i).find((r) => /<th[\s>]/i.test(r)) || "";
@@ -161,8 +263,9 @@ async function yugtorg() {
   else { cookie = process.env.YUGTORG_COOKIE; if (cookie) console.log("YugTorg: автологін не вдався → fallback на YUGTORG_COOKIE"); }
   if (!cookie) { console.warn("YugTorg: немає ні автологіну (YUGTORG_EMAIL/PASSWORD), ні YUGTORG_COOKIE — пропускаю"); return []; }
   const items = [];
+  const seenY = new Set(); // одна позиція може бути і в батьківському, і в дочірньому розділі
   let npY = 0;
-  for (const cid of YUG_CATS) {
+  for (const [cid, hint] of [...YUG_CATS.map((c) => [c, ""]), ...YUG_APT_CATS]) {
     for (let page = 1; page <= 8; page++) {
       let rows = [];
       try {
@@ -180,9 +283,11 @@ async function yugtorg() {
       } catch (e) { console.warn(`YugTorg cat ${cid} p${page}: ${e.message}`); break; }
       if (!rows.length) break;
       for (const { name, avail, price } of rows) {
-        const cat = classify(name); if (!cat) continue;
-        if (price) npY++;
+        if (seenY.has(name)) continue; seenY.add(name);
         const P = price ? { price } : {};
+        const cat = classify(name);
+        if (!cat) { const a = aptItem(name, hint); if (a) { if (price) npY++; items.push({ ...a, sup: "YugTorg", avail, ...P }); } continue; }
+        if (price) npY++;
         if (cat === "inv") { const s = parseInverter(name); if (s.kw) items.push({ cat, model: name, sup: "YugTorg", avail, ...s, ...P }); }
         else if (cat === "bat") { const s = parseBattery(name); items.push({ cat, model: name, sup: "YugTorg", avail, ...s, ...P }); }
         else { const pi = panelInfo(name); if (pi.watt != null || pi.len != null) items.push({ cat, model: name, sup: "YugTorg", avail, watt: pi.watt, brand: panelBrand(name), dim: pi.dim, size: pi.size, ...P }); }
@@ -269,7 +374,17 @@ async function atmo() {
       if (!rows.length) break;
       for (const p of rows) {
         const name = p.name || "";
-        const cat = classify(name); if (!cat) continue;
+        const cat = classify(name);
+        if (!cat) {
+          // «Квартири / резерв»: лише з проходів по категоріях інверторів/АКБ (не з проходу «весь каталог»)
+          if (only) continue;
+          const a = aptItem(name, cid === 448 ? "інвертори" : cid === 494 ? "акумулятори" : "");
+          if (!a) continue;
+          if (p.id != null) { if (seen.has(p.id)) continue; seen.add(p.id); }
+          const price = atmoPrice(p); if (price) npA++;
+          items.push({ ...a, sup: "Atmo", avail: atmoAvail(p.quantity), ...(price ? { price } : {}) });
+          continue;
+        }
         if (only && cat !== only) continue;
         if (p.id != null) { if (seen.has(p.id)) continue; seen.add(p.id); }
         const avail = atmoAvail(p.quantity);
@@ -285,7 +400,7 @@ async function atmo() {
     // гучне попередження: порожній прохід = Atmo щось змінили (категорії, назви, API)
     if (items.length === before) console.warn(`⚠️ Atmo ${label}: 0 позицій — перевір структуру каталогу на my.atmo.pro`);
   }
-  console.log(`Atmo: ${items.length} позицій (${npA} з ціною): інв ${items.filter((i) => i.cat === "inv").length}, АКБ ${items.filter((i) => i.cat === "bat").length}, панелі ${items.filter((i) => i.cat === "pan").length}`);
+  console.log(`Atmo: ${items.length} позицій (${npA} з ціною): інв ${items.filter((i) => i.cat === "inv").length}, АКБ ${items.filter((i) => i.cat === "bat").length}, панелі ${items.filter((i) => i.cat === "pan").length}, квартири ${items.filter((i) => i.cat === "apt").length}`);
   return items;
 }
 
@@ -323,16 +438,17 @@ function findCol(rows, re) {
   return -1;
 }
 // Постачальники з фіксованими колонками ціни (лише готівка). Букви → індекси: C=2, F=5, J=9.
-const SHEET_PRICE = { Sakoenergy: { cash: 2, cur: "$" }, Intersolar: { cash: 9, cur: "$" }, SunRise: { cash: 5, cur: "$" } };
+const SHEET_PRICE = { Sakoenergy: { cash: 2, cur: "$" }, Intersolar: { cash: 9, cur: "$" }, SunRise: { cash: 5, cashAlt: 6, cur: "$" } };
 function pickSheetPrice(cells, cfg) {
   if (!cfg) return null;
   const f = cfg.factor || 1, p = cfg.round, out = {};
   if (cfg.cash != null) { const v = roundP(parsePrice(cells[cfg.cash]), f, p); if (v != null) out.cash = v; }
+  if (out.cash == null && cfg.cashAlt != null) { const v = roundP(parsePrice(cells[cfg.cashAlt]), f, p); if (v != null) out.cash = v; } // запасна колонка (SunRise: ОПТ порожній → «Дилер»)
   if (cfg.vat != null) { const v = roundP(parsePrice(cells[cfg.vat]), f, p); if (v != null) out.vat = v; }
   if (cfg.cashCols) { const t = cfg.cashCols.map((c) => roundP(parsePrice(cells[c]), f, p)); if (t.some((x) => x != null)) out.cashTiers = t; }
   if (cfg.vatCols) { const t = cfg.vatCols.map((c) => roundP(parsePrice(cells[c]), f, p)); if (t.some((x) => x != null)) out.vatTiers = t; }
   // валюта — СПОЧАТКУ з ячейки самої позиції (лист може мішати $/€ у різних секціях!), потім фолбек cfg.cur
-  if (Object.keys(out).length) { const cur = curOf(cells[cfg.cash], cells[cfg.vat], ...(cfg.cashCols || []).map((c) => cells[c]), ...(cfg.vatCols || []).map((c) => cells[c])) || cfg.cur; if (cur) out.cur = cur; }
+  if (Object.keys(out).length) { const cur = curOf(cells[cfg.cash], cells[cfg.cashAlt], cells[cfg.vat], ...(cfg.cashCols || []).map((c) => cells[c]), ...(cfg.vatCols || []).map((c) => cells[c])) || cfg.cur; if (cur) out.cur = cur; }
   return Object.keys(out).length ? out : null;
 }
 
@@ -425,7 +541,18 @@ async function sheets() {
             const k = classify(name); if (k) { cat = k; model = name; }
           }
         }
-        if (!cat) continue;
+        // 3) «Квартири / резерв»: не Deye/Felicity — станції, 2в1, АКБ, інвертори інших брендів
+        let apt = null;
+        if (!cat) {
+          let cand = ""; for (const c of cells) { const cc = normCell(c); if (/[a-zа-яіїєґ]/i.test(cc) && cc.length > cand.length) cand = cc; }
+          if (cand.length >= 6 && !/бренд|модель|наявність|прайс|найменування/i.test(cand)) {
+            let name = cand;
+            const sb = (section.match(/\b(Victron Energy|Victron|Pylontech)\b/i) || [])[1]; // Solarity: бренд лише в рядку-розділі
+            if (sb && !new RegExp(sb.split(" ")[0], "i").test(name)) name = sb + " " + name;
+            apt = aptItem(name, section); if (apt) model = name;
+          }
+          if (!apt) continue;
+        }
         model = normCell(model);
         if (/бренд|модель|наявність|прайс|найменування/i.test(model)) continue; // рядок-шапка, не товар
         let avail, price;
@@ -443,6 +570,7 @@ async function sheets() {
         }
         if (price) np++;
         const P = price ? { price } : {};
+        if (apt) { items.push({ ...apt, model, sup, avail, ...P }); n++; continue; }
         if (cat === "inv") { const s = parseInverter(model); if (s.kw) { items.push({ cat, model, sup, avail, ...s, ...P }); n++; } }
         else if (cat === "bat") { const s = parseBattery(model); items.push({ cat, model, sup, avail, ...s, ...P }); n++; }
         else { const pi = panelInfo(model, cells); if (pi.watt != null || pi.len != null) { items.push({ cat, model, sup, avail, watt: pi.watt, brand: panelBrand(model), dim: pi.dim, size: pi.size, ...P }); n++; } }
@@ -475,16 +603,37 @@ async function ratech() {
       const brand = normCell(cells[0]), mr = normCell(cells[1]);
       if (mr.length < 4 || /модель|бренд/i.test(mr)) continue;
       const model = KNOWN_BRAND.test(mr) ? mr : (brand ? brand + " " + mr : mr);
-      const cat = classify(model); if (cat !== "inv" && cat !== "bat") continue;
+      const cat = classify(model);
+      const apt = cat ? null : aptItem(model, "акумулятори інвертори");
+      if (cat !== "inv" && cat !== "bat" && !apt) continue;
       const cash = roundP(parsePrice(cells[9]), 1, 2), vat = roundP(parsePrice(cells[10]), 1, 2);
       if (cash == null && vat == null) continue;
       const price = { cur: "$" }; if (cash != null) price.cash = cash; if (vat != null) price.vat = vat;
       const avail = sheetAvail(normCell(cells[11]));
+      if (apt) { items.push({ ...apt, sup: "RaTech", avail, price }); n++; continue; }
       if (cat === "inv") { const s = parseInverter(model); if (s.kw) { items.push({ cat, model, sup: "RaTech", avail, ...s, price }); n++; } }
       else { const s = parseBattery(model); items.push({ cat, model, sup: "RaTech", avail, ...s, price }); n++; }
     }
     console.log(`RaTech/інв+АКБ: ${n} позицій`);
   } catch (e) { console.warn("RaTech/інв+АКБ: " + e.message); }
+  // 1б) Victron Energy (вкладка «Victron Energy»): бренд | модель | номінальна потужність, Вт | … | Ціна в € | наявність
+  try {
+    const rows = await ratechTab("Victron Energy");
+    const iW = findCol(rows, /номінальн/i), iP = findCol(rows, /ціна/i);
+    let n = 0;
+    for (const cells of rows) {
+      const brand = normCell(cells[0]), mr = normCell(cells[1]);
+      if (!/victron/i.test(brand) || mr.length < 4) continue;
+      const model = "Victron Energy " + mr;
+      const a = aptItem(model, "Victron інвертори"); if (!a) continue; // контролери MPPT, запобіжники тощо відсікаються
+      const w = iW >= 0 ? parsePrice(cells[iW]) : null; if (w && a.kind === "inv") a.kw = Math.round(w / 100) / 10; // точний номінал з колонки прайсу
+      const cash = iP >= 0 ? roundP(parsePrice(cells[iP]), 1, 2) : null;
+      const st = cells.slice(iP >= 0 ? iP + 1 : 2).map(normCell).find((c) => /наявн|запит|очіку|немає/i.test(c)) || "";
+      const avail = /в наявн/i.test(st) ? "yes" : /немає/i.test(st) ? "no" : "soon"; // «По запиту»/порожньо → уточнювати
+      items.push({ ...a, sup: "RaTech", avail, ...(cash != null ? { price: { cash, cur: "€" } } : {}) }); n++;
+    }
+    console.log(`RaTech/Victron: ${n} позицій`);
+  } catch (e) { console.warn("RaTech/Victron: " + e.message); }
   // 2) Панелі (будь-який бренд, $/Вт, тарифи за кількістю: <36=H, 36–108/>108=від палети I/J)
   try {
     const rows = await ratechTab("Сонячні панелі");
@@ -518,19 +667,25 @@ async function avtonomka() {
     const res = await fetch(`https://docs.google.com/spreadsheets/d/${AVTONOMKA_ID}/gviz/tq?tqx=out:csv`, { headers: { "user-agent": "Mozilla/5.0 (catalog-bot ESCORE)" }, redirect: "follow" });
     if (!res.ok) { console.warn("Avtonomka: HTTP " + res.status); return items; }
     const rows = parseCSV(await res.text());
-    let category = null, brand = null, n = 0;
+    let category = null, brand = null, sectionHint = "", n = 0;
     for (const cells of rows) {
       const ne = cells.map(normCell);
       const joined = ne.filter(Boolean).join(" ").toLowerCase();
-      if (/залишок/.test(joined)) { category = /інвертор/.test(joined) ? "inv" : /акумулятор/.test(joined) ? "bat" : null; brand = null; continue; } // рядок-категорія
-      if (/кабель|зарядн|автомат|інші товари/.test(joined)) { category = null; brand = null; continue; }
+      if (/залишок/.test(joined)) { category = /інвертор/.test(joined) ? "inv" : /акумулятор/.test(joined) ? "bat" : null; brand = null; sectionHint = joined; continue; } // рядок-категорія
+      if (/кабель|зарядн|автомат|інші товари/.test(joined)) { category = null; brand = null; sectionHint = ""; continue; }
       const lone = ne.filter(Boolean);
-      if (lone.length <= 2 && /^(deye|felicity|must|dah\s*solar|dah)$/i.test(lone[0])) { brand = lone[0].toLowerCase().replace(/\s+/g, " "); continue; } // рядок-бренд
+      if (lone.length <= 2 && /^[A-Za-z][A-Za-z\s-]{1,15}$/.test(lone[0] || "")) { brand = lone[0].toLowerCase().replace(/\s+/g, " "); continue; } // рядок-бренд
       const b = ne[1]; if (!b || b.length < 5) continue; // товар: модель у B
-      if (!category || (brand !== "deye" && brand !== "felicity")) continue;
-      const price = roundP(parsePrice(cells[3]), 1, 2); if (price == null) continue; // ціна в об'єднаній D:F → у D
       const g = ne[6];
       const avail = /\+/.test(g) ? "yes" : /закінч|нема|немає|відсут|знято/i.test(g) ? "no" : "soon";
+      if (!/deye|felicity/i.test(b) && brand !== "deye" && brand !== "felicity") { // «Квартири / резерв»: інші бренди, 2в1, станції
+        const a = aptItem(b, sectionHint); if (!a) continue;
+        const pr = roundP(parsePrice(cells[3]), 1, 2); // «По запиту» → без ціни
+        items.push({ ...a, sup: "Avtonomka", avail, ...(pr != null ? { price: { cash: pr, cur: "$" } } : {}) }); n++;
+        continue;
+      }
+      if (!category) continue;
+      const price = roundP(parsePrice(cells[3]), 1, 2); if (price == null) continue; // ціна в об'єднаній D:F → у D
       const model = /deye|felicity/i.test(b) ? b : (brand === "deye" ? "Deye " : "Felicity ") + b;
       const P = { price: { cash: price, cur: "$" } };
       if (category === "inv") { const s = parseInverter(model); items.push({ cat: "inv", model, sup: "Avtonomka", avail, ...s, ...P }); n++; }
@@ -560,10 +715,14 @@ async function slavik() {
         continue;
       }
       if (!category || a.length < 5) continue;
-      if (!/deye|felicity/i.test(a)) continue; // тільки Deye + Felicity
       const price = roundP(parsePrice(cells[1]), 1, 2); if (price == null) continue;
       const P = { price: { cash: price, cur: "$" } };
       const avail = "soon"; // прайс без колонки наявності
+      if (!/deye|felicity/i.test(a)) { // інші бренди → «Квартири / резерв»
+        const ap = aptItem(a, category === "inv" ? "інвертори" : "акумулятори");
+        if (ap) { items.push({ ...ap, sup: "Slavik", avail, ...P }); n++; }
+        continue;
+      }
       if (category === "inv") { const s = parseInverter(a); if (s.kw) { items.push({ cat: "inv", model: a, sup: "Slavik", avail, ...s, ...P }); n++; } }
       else { const s = parseBattery(a); items.push({ cat: "bat", model: a, sup: "Slavik", avail, ...s, ...P }); n++; }
     }
@@ -617,6 +776,7 @@ async function datasheets() {
 // аксесуари до АКБ (стійки, PDU/блоки керування) — не беремо датащит самого модуля
 const BAT_ACCESSORY = /стійк|стойк|rack|pdu|блок управ|блок керув|control box|система керув/i;
 function attachDatasheet(it, dsList) {
+  if (it.cat === "apt") return null; // для «Квартир» датащитів у довіднику поки немає
   const sig = sigLat(it.model), catCode = refCode(it.model);
   const toks = (it.model || "").split(/[\s,()/]+/).map(sigLat).filter(Boolean);
   if (it.cat === "bat" && BAT_ACCESSORY.test(it.model || "")) return null;
@@ -649,7 +809,7 @@ async function main() {
   try { liveAvto = await avtonomka(); } catch (e) { console.warn("Avtonomka failed: " + e.message); }
   let liveSlavik = [];
   try { liveSlavik = await slavik(); } catch (e) { console.warn("Slavik failed: " + e.message); }
-  const allLive = [...live, ...liveAtmo, ...liveSheets, ...liveRatech, ...liveAvto, ...liveSlavik];
+  const allLive = [...live, ...liveAtmo, ...liveSheets, ...liveRatech, ...liveAvto, ...liveSlavik, ...MANUAL_APT.map((x) => ({ ...x }))];
   // будь-який постачальник, що дав живі дані, замінює свій сид; хто не відповів — лишається зі снимка
   const gotSups = new Set(allLive.map((i) => i.sup));
   const DROP = new Set(["Helius"]); // постачальники, повністю виключені з каталогу (і з живого збору, і зі снимка)
@@ -664,8 +824,9 @@ async function main() {
     if (it.ds) dsCount++;
     delete it.brand;
   }
-  const out = { generated: new Date().toISOString().slice(0, 10), note: "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.", items };
+  const out = { generated: new Date().toISOString().slice(0, 10), note: "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.", items };
   writeFileSync("catalog.json", JSON.stringify(out, null, 1));
+  console.log(`Квартири / резерв: ${items.filter((i) => i.cat === "apt").length} позицій`);
   console.log(`catalog.json: ${items.length} позицій (сид ${seed.length} + YugTorg ${live.length} + Atmo ${liveAtmo.length} + таблиці ${liveSheets.length}); датащитів ${dsCount}`);
 }
 main();

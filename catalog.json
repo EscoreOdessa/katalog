@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-28",
- "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity. Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
+ "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
    "cat": "pan",
@@ -6542,6 +6542,5852 @@
     "cash": 1800,
     "cur": "$"
    }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "AFERIY AF-P040 256Втч 400W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.4,
+   "kwh": 0.256,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 245,
+    "vat": 280,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "AFERIY AF-P010 512Втч (max 800W)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.8,
+   "kwh": 0.512,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 350,
+    "vat": 360,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея AFERIY AF-P180-B 1024Втч",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 450,
+    "vat": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея AFERIY AF-P280-B 2048Втч",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 780,
+    "vat": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "AFERIY AF-P210 2048Втч (max 2400W)",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 870,
+    "vat": 920,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "AFERIY AF-P280 від 2048Втч (max 2800W)",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2.8,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 900,
+    "vat": 930,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея AFERIY AF-P310B 3840Втч",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1500,
+    "vat": 1580,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "AFERIY AF-P310-EC-H 3840Втч (max 3600W)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1550,
+    "vat": 1650,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS R1500 LITE 1600W 1056Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.6,
+   "kwh": 1.056,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 575,
+    "vat": 630,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS S2000 Pro 2400W 1451Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.4,
+   "kwh": 1.451,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 720,
+    "vat": 780,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS R2500 2500W 2016Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.5,
+   "kwh": 2.016,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 860,
+    "vat": 960,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS R2500V2 2500W 2016Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.5,
+   "kwh": 2.016,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 850,
+    "vat": 900,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS R3500 3500W 2880Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.5,
+   "kwh": 2.88,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1340,
+    "vat": 1470,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLPOWERS R4000 4000W 3456Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": 3.456,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1680,
+    "vat": 1880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея ALLWEI B200PRO 2048 Вт·год",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 550,
+    "vat": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLWEI SGR-PPS2400-2PRO 2400W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 880,
+    "vat": 920,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "ALLWEI SGR-PPS2400-2PRO+BAT 2400W/4096Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.4,
+   "kwh": 4.096,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1430,
+    "vat": 1450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Bluetti Premium 100 V2 2000 Вт 1024 Вт·год",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 560,
+    "vat": 680,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Bluetti AC180P 1800 Вт 1440 Вт·год",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 1.8,
+   "kwh": 1.44,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 670,
+    "vat": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Bluetti Premium 200 V2 2700 Вт 2073 Вт·год",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2.7,
+   "kwh": 2.073,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1090,
+    "vat": 1310,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Bluetti Elite 320 1800 Вт 3200 Вт·год",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 1.8,
+   "kwh": 3.2,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1460,
+    "vat": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "BRAZZERS BRPRS-1024W + сонячна панель 160W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.1,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "vat": 550,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "CTOLITY AP2000 2400W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 870,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "EcoFlow Delta 2, 1800W, 1024Wh",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 1.8,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 670,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "EcoFlow Delta 3 1024Wh 1800W",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 1.8,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 670,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "EcoFlow DELTA 3 1500 (1536 Вт·год, 1800 Вт)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.8,
+   "kwh": 1.536,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1220,
+    "vat": 1500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT FDC300 300W/288Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 0.3,
+   "kwh": 0.288,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 140,
+    "vat": 140,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT F1800 1800W/1024Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 1.8,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 480,
+    "vat": 530,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT F2400 2200W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.2,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 830,
+    "vat": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT F3000 3000W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 3,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 800,
+    "vat": 880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. акумулятор FOSSiBOT FB3840 3840Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1300,
+    "vat": 1300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. акумулятор FOSSiBOT FB3840 3840Wh (друга позиція)",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1800,
+    "vat": 1800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT F3600PRO 3600W/3840Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1550,
+    "vat": 1700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "FOSSiBOT F7200 7200W/5220Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 7.2,
+   "kwh": 5.22,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 2600,
+    "vat": 2700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "IEETek P3200 3200W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 3.2,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 800,
+    "vat": 880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Optonica B400-A1 320Wh 400W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.4,
+   "kwh": 0.32,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 240,
+    "vat": 280,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Optonica B1000-A1 1036.8Wh 1000W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": 1.037,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 560,
+    "vat": 620,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея OUKITEL EP2000 (2048 Вт·год) для EP2500E",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 600,
+    "vat": 650,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Дод. батарея OUPES S2 BAT 2048Wh для S1/S2/S3",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 650,
+    "vat": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "OUPES S024 Lite 2400W 2232Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.4,
+   "kwh": 2.232,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 850,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "OUPES S3 3600W 3072Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": 3.072,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1380,
+    "vat": 1500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E300LFP 600W/288Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.6,
+   "kwh": 0.288,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 260,
+    "vat": 280,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E500LFP 600W/576Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.6,
+   "kwh": 0.576,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 290,
+    "vat": 320,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron F1000LFP 1500W/960Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 1.5,
+   "kwh": 0.96,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 440,
+    "vat": 460,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E1000LFP 2048Wh 1400W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 1.8,
+   "kwh": 1.024,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 630,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E1500LFP 2048Wh 1800W",
+   "sup": "Sakoenergy",
+   "avail": "no",
+   "kw": 2.2,
+   "kwh": 1.536,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 860,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E1500LFP 2200W/1536Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2.2,
+   "kwh": 1.536,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 720,
+    "vat": 780,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E2400LFP 2048Wh 3200W",
+   "sup": "Sakoenergy",
+   "avail": "no",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1030,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E2400LFP 2400W/2048Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2.4,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 880,
+    "vat": 980,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron F3000LFP 3600W/3072Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 3.6,
+   "kwh": 3.072,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1080,
+    "vat": 1200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E3600LFP 3600W/3072Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": 3.072,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1400,
+    "vat": 1500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "stx",
+   "model": "Акумулятор розширення Pecron EP3800-48V 3840Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 930,
+    "vat": 970,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E3800LFP 2048Wh 4200W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 4.2,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1680,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron E3800LFP 4200W/3840Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 4.2,
+   "kwh": 3.84,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 1490,
+    "vat": 1600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Pecron F5000LFP 7200W/5120Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 7.2,
+   "kwh": 5.12,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 2100,
+    "vat": 2300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Sako Alpha-w-ESS 300/1000W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 0.3,
+   "kwh": 1,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Sako Alpha-i-ESS 300/1000W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 0.3,
+   "kwh": 1,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Sako Alpha-i-ESS 500/1000W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 0.5,
+   "kwh": 1,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Sako Alpha-w-ESS 1000/2000W",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kw": 1,
+   "kwh": 2,
+   "volt": null,
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "Sako Alpha-i-ESS 1000/2000W",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": 2,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "cash": 530,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "V-TAC VT-606 500W 568Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.5,
+   "kwh": 0.568,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "vat": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "st",
+   "model": "VTOMAN Jump 1500X 1500W / 828Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.5,
+   "kwh": 0.828,
+   "volt": null,
+   "ph": null,
+   "price": {
+    "vat": 790,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "All-in-One Solar station FOSSiBOT FBP1200W+Battery 3916Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.2,
+   "kwh": 3.916,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 1455,
+    "vat": 1455,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "All-in-One Solar station FOSSiBOT FBP1200W+2Battery 5874Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.2,
+   "kwh": 5.874,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 2130,
+    "vat": 2130,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Система P100-6-H FoxESS Avocado (6 кВт, 1 фаза, АКБ 10 кВт, BMS)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": 10.24,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 1990,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Система P100E-6-H FoxESS Avocado (6 кВт, 1 фаза, АКБ 10 кВт)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": 10.24,
+   "volt": null,
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Система P100-8-H FoxESS Avocado (8 кВт, 1 фаза, АКБ 10 кВт)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": 10.24,
+   "volt": null,
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Система P100-10-H FoxESS Avocado (10 кВт, 1 фаза, АКБ 10 кВт)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 10,
+   "kwh": 10.24,
+   "volt": null,
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "ALL in ONE Hiconics MIDEA 10kW + 6kW HYBRID + BMS",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": 10,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "cash": 2800,
+    "vat": 4200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Marstek venus e 3.0 (5kwt)",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 2.5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "ALL in ONE MARSTEK Venus-E MST-BIE5-2500 2.5kW inverter+5120W АКБ",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1270,
+    "vat": 1450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "MUST HBP19-5548 VPM 2в1 5.5 кВт 5120 Втг",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 5.5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Балконна система OUKITEL EP2500E (2048 Вт·год, 2500 Вт, 4 MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.5,
+   "kwh": 2.048,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 960,
+    "vat": 1050,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "ess",
+   "model": "Системи накопичення 2в1 - 11 кВт - 15 кВт год - JC11048JMH Sunerise",
+   "sup": "SunRise",
+   "avail": "soon",
+   "kw": 11,
+   "kwh": 15,
+   "volt": "48",
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект однофазної гібридної системи Fronius Primo GEN24 5.0 Plus + Reserva 6,3",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 5,
+   "kwh": 6.3,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "cash": 4953.04,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект однофазної гібридної системи Fronius Primo GEN24 8.0 Plus + Reserva 9,5",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 8,
+   "kwh": 9.5,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "cash": 6400.01,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект трифазної гібридної системи Fronius Symo GEN24 10.0 Plus SC + Reserva 9,5",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 10,
+   "kwh": 9.5,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 7067.83,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект трифазної гібридної системи Fronius Verto 15.0 Plus SPD 1+2 + Reserva 12,6",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 15,
+   "kwh": 12.6,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 8737.39,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "AXPERT 25.6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 495,
+    "vat": 540,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея BYD LV 5.0 + (5,1 кВт*год 48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.1,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 760,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "DAH Solar DHN-LVWES05-G1 100ah 51.2V",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 730,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "DAH Solar DHN-LVWES05-G1 100ah 51.2V",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 685,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "DC HOUSE 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 238,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dumfume 12,8V 100Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 238,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dumfume MINI 12,8V 100Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 240,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dumfume MINI MAX 12,8V 100Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 240,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dyness LR1.2 (12,8V 100Ah)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 250,
+    "vat": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dyness DL2.5 (25,6V 100Ah)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 580,
+    "vat": 620,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness DL5.0C Pro (5,12 кВт*год / 51,2 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 760,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness DL5.0C Heating (5,12 кВт*год/ 51,2 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 735,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness DL5.0F Heating (5,12 кВт*год/ 51,2 В)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 735,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Stack100 S51100 Heat (5,12 кВт * год / 51,2 В HV)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 725,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Stack100 S51100 Common (5,12 кВт*год/ 51,2В HV)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dyness DL5.0C (Heating) 51.2V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея з підігрівом Dyness DL5.0F Heating (5,1 кВт*год 48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 780,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dyness Power Haus (51,2V 100Ah)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 830,
+    "vat": 1090,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Dyness DL5.0C 51.2В/100Ач",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 820,
+    "vat": 990,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "HV DYNESS Stack S51100 51.2V 100Ah 5.12kWh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 810,
+    "vat": 972,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Stack280 S51280 (14,33 кВт*год / 51,2 В HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 14.33,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 1600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Stack314 S51314 (16,07 кВт*год / 51,2 В HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16.07,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 1600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Powerbrick Plus (16,07 кВт*год / 51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 16.07,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Dyness Powerbrick Max (16,07 кВт*год / 51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 16.07,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Eco-Worthy 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 218,
+    "vat": 250,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Eco-Worthy 25,6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 540,
+    "vat": 580,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "EENOVANCE MANA 16.0 (314 Ah, 51,2 В)",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1700,
+    "vat": 1977,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Eyasta LP-2048Wh 51.2V 40Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.048,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 440,
+    "vat": 490,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея EP6 (5,76kWh, 192V, IP65) Fox ESS",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.76,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 890,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Mira6 (5,76kWh, 192V, IP65+підігрів) Fox ESS",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.76,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 860,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея CQ7-M Master (7,02kWh, 122Ah, 57,6V, IP65) Fox ESS",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 7.02,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея CQ7-S Slave (7,02kWh, 122Ah, 57,6V, IP65) Fox ESS",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 7.02,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 900,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея CQ16 Fox ESS",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16.07,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 1760,
+    "vat": 2120,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Fronius Reserva 6.3 (6,3 кВт*год / 204 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 6.3,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 3432,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Fronius Reserva 9.5 (9,5 кВт*год / 307 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 9.5,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 4604.76,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 12.0 (11,9 кВт*год / 212 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 11.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 6644.15,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Fronius Reserva 12.6 (12,6 кВт*год / 409 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 12.6,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 5776.72,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Fronius Reserva 15.8 (15,8 кВт*год / 512 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 15.8,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 6948.67,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 16.0 (15,9 кВт*год / 283 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 15.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 8443.61,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 20.0 (19,9 кВт*год / 354 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 19.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 10243.07,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 24.0 (23,9 кВт*год / 425 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 23.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 12042.53,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 28.0 (27,9 кВт*год / 495 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 27.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 13841.99,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумулятор літієвий Reserva Pro 32.0 (31,9 кВт*год / 566 В)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 31.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 15641.45,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Аккумулятор Hiconics MIDEA 5kW LiFePo4, IP65",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "vat": 1000,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Hoymiles LB-16D-G3 16kwt Підігрів, ІР65",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Huawei LUNA2000-7-E1 (6,9 кВт·год)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 6.9,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 2477.32,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Li-TIME 12.8V 100Ач 1280Wh Bluetooth",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 390,
+    "vat": 390,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Li-TIME 12.8V 100Ач 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 380,
+    "vat": 400,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Li-TIME 12.8V 100Ач 1280Wh (інша версія)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 290,
+    "vat": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Li-TIME 25.6V 50Ач 1280Wh Bluetooth",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 340,
+    "vat": 400,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Li-TIME BASIC 51,2V 100Ah 5120Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 790,
+    "vat": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "LITHTECH TE12200B + Bluetooth 12,8V 200Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "vat": 580,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "LITHTECH TE12314BH + Bluetooth 12,8V 314Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 4.02,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "vat": 680,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея LuxPower Li-5 (5,12 кВт*год/ 51,2 В)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 795,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея LuxPower Li-5 (5,12 кВт*год/ 51,2 В BW)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 795,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 12.8V 100AH",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 250,
+    "vat": 270,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 25.6V 50AH",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 280,
+    "vat": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 12.8V 200AH",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 400,
+    "vat": 435,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 25.6V 100AH",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 450,
+    "vat": 470,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 51.2V 50AH for Solar",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 680,
+    "vat": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 48V 100AH for Solar",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 755,
+    "vat": 880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 25.6V 200AH",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 780,
+    "vat": 880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Merlion 48V 200AH for Solar",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 9.6,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1380,
+    "vat": 1450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP15-12100, 12V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 250,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP15-12100 12V 100Ah LiFePO4",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 250,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP15-12100 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 260,
+    "vat": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP15-24100 25.6V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP16-24100, 25.6V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 540,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP15-24100 25.6V 100Ah LiFePO4",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP16-24100, 25.6V 100Ah, 23 кг, LiFePO4",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 570,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP15-12200 12,8V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 410,
+    "vat": 460,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP15-24100 25.6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 530,
+    "vat": 560,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-24100 25.6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 580,
+    "vat": 640,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP16-48100 48V 100Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP16-24200, 25.6V 200Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP15-24200 25.6V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 695,
+    "vat": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-24200 25.6V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 850,
+    "vat": 920,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-48100 51.2V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 840,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-48100-SE 51.2V 100Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 790,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP28-48100 51.2V 100Ah 5,12KWh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 950,
+    "vat": 1050,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-24300 25.6V 300Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 7.68,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 960,
+    "vat": 1100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-24320 25.6V 300Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 8.19,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 990,
+    "vat": 1150,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-48200 51.2V 200Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 10.24,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1400,
+    "vat": 1450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP28-48200 51.2V 200Ah 10,24KWh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 10.24,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1650,
+    "vat": 1700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "MUST LP16-48300, 51.2V 300Ah LiFePO4",
+   "sup": "Avtonomka",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 15.36,
+   "volt": "48",
+   "ph": null
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Must LP16-48300 51.2V 300Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 15.36,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1750,
+    "vat": 1888,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Optonica Battery 48V 228Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 10.94,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1450,
+    "vat": 1600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Power Queen 12.8V 100Ah Mini",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 270,
+    "vat": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Power Queen 12.8V 300Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 630,
+    "vat": 720,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Power Queen 25.6V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 748,
+    "vat": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Power Queen 12.8V 410Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.25,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 890,
+    "vat": 990,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Pylontech US2000C 2,4 kWh",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.4,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 650,
+    "vat": 756,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Pylontech US5000 (5 кВт*год / 48 В)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея LiFePo4 Pylontech US5000 (4,8 кВт*год)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 890,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Pylontech US5000 4,8 kWh",
+   "sup": "RaTech",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 920,
+    "vat": 1070,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Pylontech US5000",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 4.8,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 919,
+    "vat": 1129,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Pylontech Fidus FB-L-5.12-EU-Pro (5,12 кВт * год / 51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Pylontech Fidus Plus Pro FB-L-16-Pro (16,08 кВт * год / 51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1880,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Pylontech Fidus Battery Plus FB-L-16-Pro",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 2054,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Redodo 25.6V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 748,
+    "vat": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 12,8V 100Ah mini",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 230,
+    "vat": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25.6V 50Ah (Bluetooth)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 300,
+    "vat": 320,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25.6V 50Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 360,
+    "vat": 370,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 12,8V 150Ah 1920Wh (Bluetooth)",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 1.92,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 490,
+    "vat": 510,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25,6V 100Ah 2560Wh BMS100A",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 480,
+    "vat": 500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25,6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 480,
+    "vat": 520,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 12,8V 300Ah 3840Wh (Bluetooth)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 670,
+    "vat": 730,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25,6V 150Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 3.84,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 688,
+    "vat": 720,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Ritar 25,6V 200Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 800,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Sako Li-Sun 24V200Ah 5квт",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Sako Li-Sun 48V300Ah 15квт",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 15,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1620,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Sako Li-Sun 48V320Ah 16квт",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1650,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Sako Li-Sun 48V640Ah 32квт",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 32,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 3200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "SEKO 24V 130Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 3.12,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 650,
+    "vat": 650,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "SEKO 24V 280Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 6.72,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 1100,
+    "vat": 1100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Sofar BTS 5K (5,12 кВт*год / 400 В)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 1200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "IntelliHouse-16kWh-PRO Solis (LV LiFePO4 44.8-57.6 V 314Ah 16kWh)",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 16,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1710,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "FlexCore-ID-BAT20kWh Solis (HV LiFePO4 64V 314Ah 20.09kWh)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 20.09,
+   "volt": "hv",
+   "ph": null,
+   "price": {
+    "cash": 2100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "SOONEST 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 240,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "SOONEST 12,8V 200Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 380,
+    "vat": 460,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Sunerise JC-LB5KWH 51.2V 100А/г",
+   "sup": "SunRise",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 720,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторна батарея Sunerise JC-LB16KWH 51.2V 314А/г",
+   "sup": "SunRise",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 16.08,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Timeusb 12.8V 140Ah BLUETOOTH",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.79,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 420,
+    "vat": 440,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Timeusb 12.8V 140Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.79,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 288,
+    "vat": 318,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Timeusb 12.8V 200Ah Plus",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 550,
+    "vat": 580,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Timeusb 25.6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 560,
+    "vat": 620,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "V-TAC VT48100E-W 51,2V 100Аh 5.12kWh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 790,
+    "vat": 900,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "V-TAC 48V 200Аh 9,6kWh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 9.6,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1400,
+    "vat": 1500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 235,
+    "vat": 235,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 25,6V 50Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 280,
+    "vat": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 51,2V 30Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.54,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 400,
+    "vat": 400,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 25,6V 100Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "24",
+   "ph": null,
+   "price": {
+    "cash": 390,
+    "vat": 390,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 51,2V 50Ah",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": null,
+   "kwh": 2.56,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 480,
+    "vat": 480,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Vipow 51,2V 200Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 10.24,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1250,
+    "vat": 1400,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "WattCycle WT12V100AH10 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 230,
+    "vat": 250,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "WattCycle WT12V100AH100MINIBT Bluetooth 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 260,
+    "vat": 295,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "WattCycle WT12V100AH110PRO 12,8V 100Ah",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 260,
+    "vat": 295,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "YEAGULCH Mini 12,8V 100Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 250,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "YEAGULCH Mini Max 12,8V 100Ah 1280Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.28,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 240,
+    "vat": 290,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "bat",
+   "model": "YEAGULCH 12,8V 150Ah 1920Wh",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": 1.92,
+   "volt": "12",
+   "ph": null,
+   "price": {
+    "cash": 330,
+    "vat": 390,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "ANENJI ANJ-6200W-48V-WIFI",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 420,
+    "vat": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "ANENJI ANJ-HHP-II-6.2KP-WIFI",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 460,
+    "vat": 490,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "BRAZZERS BRZ-SOLAR-600 (600VA/500W, 12V, MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.5,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 155,
+    "vat": 155,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "BRAZZERS BRZ-SOLAR-800 (800VA/640W, 12V, MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.64,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 165,
+    "vat": 165,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "BRAZZERS BRZ-SOLAR-1000 (1000VA/800W, 12V, MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.8,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 170,
+    "vat": 170,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "BRAZZERS BRZ-SOLAR-1200 (1200VA/1000W, 12V, MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 178,
+    "vat": 178,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "BRAZZERS BRZ-SOLAR-1500 (24V, MPPT)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.2,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 210,
+    "vat": 210,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "COVAX CV-PS-2200-12V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.8,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 230,
+    "vat": 240,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "COVAX CV-PS-3200-24V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 270,
+    "vat": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 720,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Однофазний інвертор Dyness D5.0K-LS (5 кВт/48В)",
+   "sup": "Intersolar",
+   "avail": "yes",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 735,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Dyness D6.0K-LS (6 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 740,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Dyness D8.0K-LS (8 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1025,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Europower RTSWm-MPPT-500LCD",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 0.3,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 160,
+    "vat": 160,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Europower RTSWm-MPPT-1000LCD",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 0.7,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 190,
+    "vat": 200,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Europower RTSWm-MPPT-2000LCD",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.4,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 230,
+    "vat": 250,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Europower RTSWm-MPPT-3000LCD",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2.1,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 460,
+    "vat": 460,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Europower RTSWm-MPPT-5000LCD",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 660,
+    "vat": 660,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Exelon EMAX PRO-10.2 KVA (10200VA/8000W, 48V)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 650,
+    "vat": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор H1-6.0-G2-WL 2MPPT Fox ESS",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 610,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор KH08 3MPPT Fox ESS",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 960,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор KH10 4MPPT Fox ESS",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 10,
+   "kwh": null,
+   "volt": null,
+   "ph": 1,
+   "price": {
+    "cash": 1100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор P3-12.0-SH Fox ESS",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": 12,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор P3-15.0-SH Fox ESS",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": 15,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор P3-Pro-20.0 Fox ESS 3MPPT",
+   "sup": "Price H",
+   "avail": "yes",
+   "kw": 20,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1890,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор 6kW Hiconics MIDEA HYBRID, IP65, 85-400V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "vat": 900,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Hoymiles HIS-6L-G3S 6kwt , 2mppt",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 780,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Hoymiles HIT-17L-G3S 17kwt, 4 mppt",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 17,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор Huawei SUN2000-8K-LC0 (8 кВт, 1 фаза, 3 MPPT)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 8,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "cash": 1244.32,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор Huawei SUN2000-10K-LC0 (10 кВт, 1 фаза, 3 MPPT)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 10,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 1,
+   "price": {
+    "cash": 1381.75,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор Huawei SUN2000-10K-MAP0 (10 кВт, 3 фази, 2 МРРТ)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 10,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1541.28,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA6000 Wide PV (6 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 500,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "LuxPower SNA6000",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 490,
+    "vat": 600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 625,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA2-EU-LT 14K (14 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 14,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 975,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA14000 WPV (14 кВт, 1 фаза)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 14,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1100,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV18-1012VPK 1 кВт 12 В",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 195,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-1012VMPK",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 195,
+    "vat": 215,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-1012VPM II",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 195,
+    "vat": 215,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-1012VPM",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 195,
+    "vat": 215,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV18-1512VPM II 12V 1.5kW",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 1.5,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 210,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-1512VPM",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.5,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 210,
+    "vat": 230,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV18-2012 ECO 2 кВт 12 В",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 2,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 245,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-2012 PREM 2 кВт 12 В",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 2,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-2012PRO",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 2,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 250,
+    "vat": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3024ECO",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 240,
+    "vat": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3024VMPK",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 290,
+    "vat": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV18-3224VPM II 24V 3.2kW",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 3.2,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 260,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV18-3224VPM II 24V 3.2kW",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 3.2,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 295,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3224VPM II",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.2,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 280,
+    "vat": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3624PREM 3.6 кВт 24 В",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 3.6,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 310,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3624PREM",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 330,
+    "vat": 420,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-3624PRO",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3.6,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 290,
+    "vat": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV19-4024 EXP 4 кВт 24 В",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-4024ECO 4000W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 345,
+    "vat": 378,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-5248PRO",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 5.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 400,
+    "vat": 430,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV19-6048EXP 48V 6 kW Wi-Fi",
+   "sup": "Avtonomka",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Must PV19-6048EXP 48V 6 kW",
+   "sup": "Slavik",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PH19-6048EXP",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 440,
+    "vat": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV19-6048EXP",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 460,
+    "vat": 480,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-6048PRO II",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 480,
+    "vat": 480,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV18-6048 PRO",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 470,
+    "vat": 490,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV19-6548EXP",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 460,
+    "vat": 480,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PV19-8048EXP",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 680,
+    "vat": 700,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PH19-10048EXP",
+   "sup": "YugTorg",
+   "avail": "soon",
+   "kw": 10,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 640,
+    "vat": 680,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MUST PH11-12KL3 EU",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": null,
+   "price": {
+    "cash": 1680,
+    "vat": 1680,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "NTOP NTP1000-12 (1000W, 12V)",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 210,
+    "vat": 240,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "ORBUS Axpert VP1000-12",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": null,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 195,
+    "vat": 240,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "ORBUS ORB-1.6KW",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1.6,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 230,
+    "vat": 280,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "ORBUS VP3000-24",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 3,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 265,
+    "vat": 300,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR XLS-1200",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 175,
+    "vat": 195,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR RTSWm-MPPT-MPS-2012",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 2,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 410,
+    "vat": 410,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR RTSWm-MPPT-MPS-4048",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 420,
+    "vat": 420,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR RTSWm-MPPT-MPS-6048",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 470,
+    "vat": 470,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR RTSWm-MPPT-MPS-8048",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 750,
+    "vat": 750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "RITAR RTSWm-MPPT-MPS-12048",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 850,
+    "vat": 850,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Sako Sunon-v 4.5k 24v",
+   "sup": "Sakoenergy",
+   "avail": "soon",
+   "kw": 4.5,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Sako Sunon-v 6.2k 48v",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 6.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 450,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Sako Sunpolo 8.2KW/48V",
+   "sup": "Sakoenergy",
+   "avail": "yes",
+   "kw": 8.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Sofar HYD 15KTL-3PH (15 кВт, 3 фази, 2 MPPT)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 15,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1000,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Sofar HYD 20KTL-3PH (20 кВт, 3 фази, 2 MPPT)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 20,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1000,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH1P5K-L-PLUS (5 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 730,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH1P6K-L-PLUS (6 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 694,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор S6-EH1P6K-L-PLUS Solis (6 kW, 1 фаза, LV)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 740,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH1P8K-L-PLUS (8 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 969,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор S6-EH1P8K-L-PLUS Solis (8 kW, 1 фаза, LV)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 990,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH3P10K02-NV-YD-L (10 кВт, 3 фази, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 10,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1330,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор S6-EH1P10K-L-PLUS Solis (10 kW, 1Ph, LV)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 10,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1345,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "SOLIS S6-EH3P10K02-NV-YD-L",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 10,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1776,
+    "vat": 2131,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH3P12K02-NV-YD-L (12 кВт, 3 фази, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1425,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор S6-EH3P12K02-NV-YD-L Solis (12 kW, 3 фази, LV)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1570,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Solis S6-EH3P15K02-NV-YD-L (15 кВт, 3 фази, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 15,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1663,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор S6-EH3P15K02-NV-YD-L Solis (15kW, 3 фази, LV)",
+   "sup": "Price H",
+   "avail": "soon",
+   "kw": 15,
+   "kwh": null,
+   "volt": "48",
+   "ph": 3,
+   "price": {
+    "cash": 1730,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "SOLIS S6-EH3P15K-H",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 15,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1666,
+    "vat": 1999,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "SOLIS S6-EH3P20K-H",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 20,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1842,
+    "vat": 2211,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний сонячний інвертор JC06048JMH - 6 кВт - 1 МРРТ – 1 фаза",
+   "sup": "SunRise",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 400,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний сонячний інвертор JC11048JMH - 11 кВт - 2 МРРТ – 1 фаза",
+   "sup": "SunRise",
+   "avail": "yes",
+   "kw": 11,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор 12кВт Sunerise ZXB01-SPM-123G-EU",
+   "sup": "SunRise",
+   "avail": "no",
+   "kw": 12,
+   "kwh": null,
+   "volt": null,
+   "ph": 3
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Гібридний інвертор 20 кВт Sunerise SUN-20-PD0200G-TPS-EU",
+   "sup": "SunRise",
+   "avail": "yes",
+   "kw": 20,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 1750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "TOMMATECH TT-NEW5K/MPPT 48V 5000W",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 480,
+    "vat": 550,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "TOMMATECH PLUS 7.2kW 48V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 7.2,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1120,
+    "vat": 1120,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Afore/V-TAC 6kW/48V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 750,
+    "vat": 950,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Isuna/Sinexcel/V-TAC 6kW 48V 100A MPPT",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 6,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 750,
+    "vat": 990,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "PHOENIX 24/500 VE.DIRECT SCHUKO",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 0.4,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 111,
+    "vat": 117,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 12/800/35",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 0.7,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 200,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 12/800/35-16",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 0.7,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 327,
+    "vat": 344,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 24/1200/25",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 1,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 485,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 12/1200/50-16",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 1,
+   "kwh": null,
+   "volt": "12",
+   "ph": 1,
+   "price": {
+    "cash": 400,
+    "vat": 422,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 24/1200/25-16",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 1,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 400,
+    "vat": 422,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 24/1600/40",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 1.3,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 950,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Multiplus 48/1600/13-16",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 1.3,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 396,
+    "vat": 417,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 24/2000/50",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 1.6,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 1150,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus C 24/2000/50-30",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 1.6,
+   "kwh": null,
+   "volt": "24",
+   "ph": 1,
+   "price": {
+    "cash": 637,
+    "vat": 684,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/3000/35-32 230V (3 кВА/2,4 кВт)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 2.4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 409.67,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/3000/35-32 GX (3 кВА/2,4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 2.4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 466.79,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/3000/35-32-GX",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 2.4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 500,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/3000/35-32 GX",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 2.4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 474,
+    "vat": 510,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/4k5/55-32 230V (4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 532.03,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/4k5/55-32 230V GX (4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 593.99,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/5000/70-50 230V (5 кВА/4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 583.64,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/5000/70-50 (5 кВА/4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 583.98,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/5000/70-50 GX (5 кВА/4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 718.9,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy Quattro II 48/5000/70-50/50 (5 кВА/4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 912.7,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy EasySolar-II 48/5000/70-50 MPPT 250/100 GX (5 кВА/4 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1432.34,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 48/5000/70-100",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 840,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/5000/70-50",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 588,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/5000/70-50 - GX",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 750,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/5000/70-100/100",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1175,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "EasySolar-II 48/5000/70-100 MPPT250/100",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1233,
+    "vat": 1298,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/5000/70-50",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 555,
+    "vat": 596,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/5000/70-50-GX",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 688,
+    "vat": 780,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Multiplus 48/5000/70-100 230 V",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 856,
+    "vat": 921,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/5000/70-100/100",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 4,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1208,
+    "vat": 1299,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор автономний Victron Energy Multi RS Solar 48/6000/100-450/100 (6 кВА/5 кВт, 2 MPPT)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1154.5,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Multi RS Solar 48/6000",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1210,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Victron Energy Multi RS Solar 48/6000/100-450/80",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1081,
+    "vat": 1162,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/6k5/100-50 (6 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 5.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 751.31,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/6k5/100-50 230V GX (6 кВт)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 5.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 802.51,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/6k5/100-50 GX (NEW)",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 5.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 762,
+    "vat": 820,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/6k5/100-50 (NEW)",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 5.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 645,
+    "vat": 694,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/8000/110-100/100 (8 кВА/6,5 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1127.51,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy Quattro 48/8000/110-100/100 (8 кВА/6,5 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1530.43,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/8000/110-100/100",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1460,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/8000/110-100",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1061,
+    "vat": 1117,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/8000/110-100/100",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1311,
+    "vat": 1410,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/10000/140-100/100 (10 кВА/8 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1346.78,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy Quattro 48/10000/140-100/100 (10 кВА/8 кВт)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/10000/140-100/100",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1735,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/10000/140-100",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1223,
+    "vat": 1315,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/10000/140-100/100",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 8,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1567,
+    "vat": 1688,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/15000/200-100 (15 кВА/12 кВт)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1879.93,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy Quattro 48/15000/200-100/100 (15 кВА/12 кВт)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 2398.61,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/15000/200-100/100",
+   "sup": "RaTech",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 2150,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus-II 48/15000/200-100",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 1731,
+    "vat": 1862,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Quattro 48/15000/200-100/100",
+   "sup": "Solarity",
+   "avail": "soon",
+   "kw": 12,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 2059,
+    "vat": 2215,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy Multi HS19 Solar 15kW (15 кВт, 3 фази, 4 MPPT)",
+   "sup": "Atmo",
+   "avail": "no",
+   "kw": 15,
+   "kwh": null,
+   "volt": "hv",
+   "ph": 3,
+   "price": {
+    "cash": 3673.04,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Victron Energy MultiPlus 48/20k/250-100 230V (20 кВт)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 16,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 2243.89,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "MultiPlus 48/20k/250-100 (New)",
+   "sup": "Solarity",
+   "avail": "yes",
+   "kw": 16,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 2040,
+    "vat": 2193,
+    "cur": "€"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "HGM-11KW (hybrid) 11000W 48V",
+   "sup": "YugTorg",
+   "avail": "yes",
+   "kw": 11,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 690,
+    "vat": 800,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект: інвертор INVT BD5KTL-LL1 5 кВт + батарея INVT GRP5.12",
+   "sup": "energytrust.net.ua",
+   "avail": "soon",
+   "kw": 5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 69120,
+    "cur": "грн"
+   },
+   "url": "https://energytrust.net.ua/product/komplekt-invt-5kw-invt-5-12kwh/"
+  },
+  {
+   "cat": "apt",
+   "kind": "kit",
+   "model": "Комплект: інвертор Zonergy Venus 5000S 5 кВт + батарея Limestone 5H-P",
+   "sup": "energytrust.net.ua",
+   "avail": "yes",
+   "kw": 5,
+   "kwh": 5.12,
+   "volt": "48",
+   "ph": 1,
+   "price": {
+    "cash": 75330,
+    "cur": "грн"
+   },
+   "url": "https://energytrust.net.ua/product/komplekt-zonergy-5kw-limestone-5-12kwh/"
   }
  ]
 }

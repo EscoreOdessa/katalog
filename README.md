@@ -14,8 +14,28 @@
 | **Інвертори** | потужність (кВт, від/до), фазність (1/3), напруга АКБ (HV/LV) | **Deye + Felicity** |
 | **Батареї** | ємність (кВт·год, від/до), напруга (HV/LV) | **Deye + Felicity** |
 | **Панелі** | потужність (Вт, від/до), **розмір** (малі / середні / великі) | будь-який бренд |
+| **🏠 Квартири / резерв** | тип, ємність (кВт·год, від/до), потужність (кВт, від/до), напруга АКБ (12/24/48/HV), сортування за ціною і ціною за кВт·год | **усі, крім Deye і Felicity** |
 
 Скрізь є перемикач **«лише в наявності»**.
+
+### Вкладка «Квартири / резерв»
+
+Рішення для квартир і резервного живлення — усе, що **не Deye і не Felicity**, з усіх живих джерел:
+
+| Тип (`kind`) | Що це | Приклади |
+|---|---|---|
+| `st` | Зарядна станція | EcoFlow, Pecron, Bluetti, Allpowers, Sako Alpha-ESS |
+| `stx` | Батарея розширення до станції | Pecron EP3800, Allwei B200PRO |
+| `ess` | Система 2в1 (інвертор + АКБ) | Marstek Venus E, Must HBP19, Fox Avocado |
+| `kit` | Комплект | Fronius GEN24 + Reserva, INVT / Zonergy (energytrust) |
+| `bat` | АКБ від 1 кВт·год | Pylontech, Dyness, Must, Ritar, Fox, Solis, Hoymiles |
+| `inv` | Гібридний / автономний інвертор до 25 кВт | Must, Victron, Solis, LuxPower, Fox, Sako |
+
+**Як визначаються параметри.** `aptItem()` у `build.mjs` розбирає назву: потужність (кВт/Вт, коди Must `PV18-3224` = 3,2 кВт/24 В, Victron `48/5000` = 5 кВА ≈ 4 кВт), ємність (кВт·год, Вт·год або напруга × А·год), напругу АКБ і фазність. Підказкою служить назва розділу у прайсі. Де назва в прайсі хибна чи неповна (Pecron, Marstek, Pylontech, Fox тощо) — правка береться з довідника **`APT_FIX`**. Аксесуари (BMS, стійки, кабелі, контролери MPPT), мережеві інвертори, комерційні системи (інвертори >25 кВт, BESS >60 кВт·год) і дрібні АКБ <1 кВт·год відкидаються.
+
+**Ручні позиції** без прайсу постачальника (зараз — два комплекти з energytrust.net.ua, ціна в грн) — масив **`MANUAL_APT`** у `build.mjs`.
+
+**Ціна за 1 кВт·год** рахується на сторінці (ціна ÷ ємність) у валюті позиції — порівнюйте в межах однієї валюти.
 
 **Пошук за назвою.** Окреме поле зверху шукає за назвою одразу **по всіх групах** (інвертори + батареї + панелі) —
 напр. «Deye 12K SG04», «Felicity IVEM6048» або «Jinko 620». Кілька слів = усі мають збігтися.
@@ -82,9 +102,9 @@
 | **Intersolar** | [таблиця](https://docs.google.com/spreadsheets/d/1urSlWzmui3nszA03kA9XFUoXgFhUHwUFRfraaiC5hE8/edit) | Google Sheet | тільки готівка $ |
 | **SunRise** | [таблиця](https://docs.google.com/spreadsheets/d/1Wog9MpKlV90ItO3GfagvxUHqGbWPLiZJ9fJnL_KbAFc/edit) | Google Sheet | тільки готівка $ |
 | **Price H** | [таблиця](https://docs.google.com/spreadsheets/d/1OpG0sPkM8oFXYCNgVCUp-EZx5AIhj0aS_WGVQahWrt8/edit) | Google Sheet | два блоки: в наявності / передзамовлення; $ |
-| **RaTech** | [таблиця](https://docs.google.com/spreadsheets/d/1w9YuFd4pqGR1bkW1FeVD1kGjMHOuKHWTSU1EaroHkoc/edit) | Google Sheet | інв/АКБ + панелі $/Вт із тарифами за палетою |
-| **Avtonomka** | [таблиця](https://docs.google.com/spreadsheets/d/1hUWLK904eO_jA5wtsJRXIcuyfwHeNJdeo5CteDCY4-0/edit) | Google Sheet | тільки Deye + Felicity; готівка $ |
-| **Slavik** | [таблиця](https://docs.google.com/spreadsheets/d/1RzpyWCbIYrxz9zX58FU1iOUpED0rysGNhfYdcA4dnY0/edit) | Google Sheet (публічна копія) | тільки Deye + Felicity; готівка $ |
+| **RaTech** | [таблиця](https://docs.google.com/spreadsheets/d/1w9YuFd4pqGR1bkW1FeVD1kGjMHOuKHWTSU1EaroHkoc/edit) | Google Sheet | інв/АКБ + панелі $/Вт із тарифами за палетою + вкладка Victron (€) |
+| **Avtonomka** | [таблиця](https://docs.google.com/spreadsheets/d/1hUWLK904eO_jA5wtsJRXIcuyfwHeNJdeo5CteDCY4-0/edit) | Google Sheet | Deye + Felicity у свої вкладки, решта (Must, DAH, EcoFlow, 2в1) — у «Квартири»; готівка $ |
+| **Slavik** | [таблиця](https://docs.google.com/spreadsheets/d/1RzpyWCbIYrxz9zX58FU1iOUpED0rysGNhfYdcA4dnY0/edit) | Google Sheet (публічна копія) | Deye + Felicity у свої вкладки, Must/DAH — у «Квартири»; готівка $ |
 | **Solarity** | [дзеркало](https://docs.google.com/spreadsheets/d/1i3u_awTfs-TMYt1YvHqXmfzguB_ThPGSt4bJYh4vg70/edit) | публічне дзеркало (IMPORTRANGE) | ціна завжди −5%; див. нижче |
 
 **Знімок** — лежать статично зі старого збору, **не оновлюються** і **без цін**:
@@ -126,12 +146,13 @@
   "items": [
     { "cat": "inv", "model": "Deye SUN-12K-SG04LP3", "sup": "YugTorg", "avail": "yes", "kw": 12, "ph": 3, "hv": false, "price": { "cash": 1600, "vat": 1730, "cur": "у.е." } },
     { "cat": "bat", "model": "Felicity FLA48280", "sup": "Slavik", "avail": "soon", "kwh": 14.34, "hv": false, "price": { "cash": 1680, "cur": "$" } },
-    { "cat": "pan", "model": "Jinko 620", "sup": "Sakoenergy", "avail": "soon", "watt": 620, "ds": "https://…" }
+    { "cat": "pan", "model": "Jinko 620", "sup": "Sakoenergy", "avail": "soon", "watt": 620, "ds": "https://…" },
+    { "cat": "apt", "kind": "ess", "model": "Marstek venus e 3.0 (5kwt)", "sup": "Sakoenergy", "avail": "yes", "kw": 2.5, "kwh": 5.12, "volt": "48", "ph": 1, "price": { "cash": 1200, "cur": "$" } }
   ]
 }
 ```
 
-- `cat` — `inv` | `bat` | `pan`
+- `cat` — `inv` | `bat` | `pan` | `apt` (Квартири / резерв: `kind` = `st` | `stx` | `ess` | `kit` | `bat` | `inv`; `volt` = `12` | `24` | `48` | `hv`; `url` — сторінка товару для ручних позицій)
 - `avail` — `yes` | `soon` | `no`
 - `price` — `{ cash?, vat?, cashTiers?[3], vatTiers?[3], cur }` (може бути відсутня)
 - `ds` — посилання на datasheet (за наявності)
@@ -158,7 +179,7 @@
   або видалити його рядок / функцію.
 - Після змін оновити також **README** і рядок **`note`** у `build.mjs`.
 
-`YUG_CATS` (YugTorg) і `ATMO_CATS` (Atmo) — масиви категорій для обходу. Datasheet ведуться в окремій
+`YUG_CATS` (YugTorg) і `ATMO_CATS` (Atmo) — масиви категорій для обходу. Розділи YugTorg для «Квартир» (гібридні/автономні інвертори, LiFePO4-АКБ, зарядні станції) — у **`YUG_APT_CATS`**, з підказкою типу розділу. Datasheet ведуться в окремій
 [таблиці-довіднику](https://docs.google.com/spreadsheets/d/1ARtSVPQ9n03UZdtlP3sy9iRUUDQ3dOLvLMQSsHT75Mc/edit).
 
 ## Файли репозиторію

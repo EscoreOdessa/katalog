@@ -42,6 +42,10 @@
   .spec{color:var(--muted);font-size:13px}
   .empty{padding:24px;text-align:center;color:var(--muted)}
   a{color:var(--brand2)}
+  .tablewrap{overflow-x:auto;border-radius:12px}
+  .kind{display:inline-block;font-size:11px;padding:1px 8px;border-radius:7px;white-space:nowrap;background:#eef3f4;color:var(--brand)}
+  .k-st{background:#e8f0fe;color:#1a56b8} .k-stx{background:#e8f0fe;color:#5b7bb8} .k-ess{background:#f3e8fd;color:#7b2cbf} .k-kit{background:#fdeee3;color:#b4520a} .k-bat{background:#e4f4e4;color:#1f7a3d} .k-inv{background:#eef3f4;color:var(--brand)}
+  .hint{font-size:12px;color:var(--muted);margin:-6px 2px 12px}
 </style>
 </head>
 <body>
@@ -64,10 +68,11 @@
     <div class="tab active" data-cat="inv">Інвертори Deye/Felicity</div>
     <div class="tab" data-cat="bat">Батареї Deye/Felicity</div>
     <div class="tab" data-cat="pan">Панелі</div>
+    <div class="tab" data-cat="apt">🏠 Квартири / резерв</div>
   </div>
   <div class="filters" id="filters"></div>
   <div class="count" id="count"></div>
-  <table><thead id="thead"></thead><tbody id="tbody"></tbody></table>
+  <div class="tablewrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
 </main>
 
 <script>
@@ -79,12 +84,17 @@ const OUTAGE_MSG='Не вдалося отримати дані з сервер�
 let DATA = [];
 const AV = {yes:['b-yes','В наявності'], soon:['b-soon','Очікується'], no:['b-no','Немає']};
 const SIZE_L = {small:'малий', med:'середній', large:'великий'};
-const TYPE_L = {inv:'Інвертор', bat:'Батарея', pan:'Панель'};
+const TYPE_L = {inv:'Інвертор', bat:'Батарея', pan:'Панель', apt:'Квартири'};
+// Вкладка «Квартири / резерв»: усе, крім Deye/Felicity. kind — підтип позиції.
+const KIND_L = {st:'Зарядна станція', stx:'Батарея до станції', ess:'Система 2в1', kit:'Комплект', bat:'АКБ', inv:'Інвертор'};
+const VOLT_L = {'12':'12 В','24':'24 В','48':'48 В (LV)','hv':'HV'};
+const typeOf = it => it.cat==='apt' ? (KIND_L[it.kind]||'Квартири') : TYPE_L[it.cat];
 // Ярлик постачальника для показу (місто поруч із назвою). Ключ у даних лишається без змін.
 const SUP_LABEL = {Intersolar:'Intersolar (Одеса)', Sakoenergy:'Sakoenergy (Одеса)', YugTorg:'YugTorg (Одеса)'};
 const supL = s => SUP_LABEL[s] || s || '';
 let cat='inv';
-const state={onlyAvail:true, ph:'', hv:'', kwMin:'', kwMax:'', kwhMin:'', kwhMax:'', wattMin:'', wattMax:'', size:'', q:'', priceMode:'cash', qty:'0'};
+const state={onlyAvail:true, ph:'', hv:'', kwMin:'', kwMax:'', kwhMin:'', kwhMax:'', wattMin:'', wattMax:'', size:'', q:'', priceMode:'cash', qty:'0',
+             kind:'', volt:'', aKwMin:'', aKwMax:'', aKwhMin:'', aKwhMax:'', sort:''};
 const tabs=document.getElementById('tabs'), filtersEl=document.getElementById('filters'),
       thead=document.getElementById('thead'), tbody=document.getElementById('tbody'),
       countEl=document.getElementById('count'), banner=document.getElementById('banner'),
@@ -132,6 +142,14 @@ function filtersHtml(){
     <div class="f"><label>до, кВт</label><input type="number" id="f-kwmax" value="${state.kwMax}"></div>
     <div class="f"><label>Фазність</label><select id="f-ph"><option value="">будь-яка</option><option value="1">1-фазний</option><option value="3">3-фазний</option></select></div>
     <div class="f"><label>Напруга</label><select id="f-hv"><option value="">будь-яка</option><option value="hv">HV</option><option value="lv">LV</option></select></div>${avail}`;
+  if(cat==='apt')return `
+    <div class="f"><label>Тип</label><select id="f-kind"><option value="">усі</option><option value="st">Зарядні станції</option><option value="stx">Батареї до станцій</option><option value="ess">Системи 2в1</option><option value="kit">Комплекти</option><option value="bat">АКБ</option><option value="inv">Інвертори</option></select></div>
+    <div class="f"><label>Ємність від, кВт·год</label><input type="number" inputmode="decimal" step="0.1" id="f-akwhmin" value="${state.aKwhMin}"></div>
+    <div class="f"><label>до, кВт·год</label><input type="number" inputmode="decimal" step="0.1" id="f-akwhmax" value="${state.aKwhMax}"></div>
+    <div class="f"><label>Потужність від, кВт</label><input type="number" inputmode="decimal" step="0.1" id="f-akwmin" value="${state.aKwMin}"></div>
+    <div class="f"><label>до, кВт</label><input type="number" inputmode="decimal" step="0.1" id="f-akwmax" value="${state.aKwMax}"></div>
+    <div class="f"><label>Напруга АКБ</label><select id="f-volt"><option value="">будь-яка</option><option value="12">12 В</option><option value="24">24 В</option><option value="48">48 В (LV)</option><option value="hv">HV</option></select></div>
+    <div class="f"><label>Сортування</label><select id="f-sort"><option value="">спершу в наявності</option><option value="price">ціна ↑</option><option value="pkwh">ціна за кВт·год ↑</option><option value="kwh">ємність ↓</option></select></div>${avail}`;
   if(cat==='bat')return `
     <div class="f"><label>Ємність від, кВт·год</label><input type="number" inputmode="decimal" id="f-kwhmin" value="${state.kwhMin}"></div>
     <div class="f"><label>до, кВт·год</label><input type="number" inputmode="decimal" id="f-kwhmax" value="${state.kwhMax}"></div>
@@ -152,6 +170,13 @@ function bind(){const g=id=>document.getElementById(id);
   if(g('f-kwhmax'))g('f-kwhmax').oninput=e=>{state.kwhMax=e.target.value;renderTable();};
   if(g('f-wattmin'))g('f-wattmin').oninput=e=>{state.wattMin=e.target.value;renderTable();};
   if(g('f-wattmax'))g('f-wattmax').oninput=e=>{state.wattMax=e.target.value;renderTable();};
+  if(g('f-kind')){g('f-kind').value=state.kind;g('f-kind').onchange=e=>{state.kind=e.target.value;renderTable();};}
+  if(g('f-volt')){g('f-volt').value=state.volt;g('f-volt').onchange=e=>{state.volt=e.target.value;renderTable();};}
+  if(g('f-sort')){g('f-sort').value=state.sort;g('f-sort').onchange=e=>{state.sort=e.target.value;renderTable();};}
+  if(g('f-akwhmin'))g('f-akwhmin').oninput=e=>{state.aKwhMin=e.target.value;renderTable();};
+  if(g('f-akwhmax'))g('f-akwhmax').oninput=e=>{state.aKwhMax=e.target.value;renderTable();};
+  if(g('f-akwmin'))g('f-akwmin').oninput=e=>{state.aKwMin=e.target.value;renderTable();};
+  if(g('f-akwmax'))g('f-akwmax').oninput=e=>{state.aKwMax=e.target.value;renderTable();};
 }
 function match(it){
   if(it.cat!==cat)return false;
@@ -163,6 +188,12 @@ function match(it){
   if(cat==='bat'){const a=num(state.kwhMin),b=num(state.kwhMax);
     if(a!=null&&(it.kwh==null||it.kwh<a))return false; if(b!=null&&(it.kwh==null||it.kwh>b))return false;
     if(state.hv==='hv'&&!it.hv)return false; if(state.hv==='lv'&&it.hv)return false;}
+  if(cat==='apt'){
+    if(state.kind&&it.kind!==state.kind)return false;
+    if(state.volt&&it.volt!==state.volt)return false;
+    const a=num(state.aKwhMin),b=num(state.aKwhMax),c=num(state.aKwMin),d=num(state.aKwMax);
+    if(a!=null&&(it.kwh==null||it.kwh<a))return false; if(b!=null&&(it.kwh==null||it.kwh>b))return false;
+    if(c!=null&&(it.kw==null||it.kw<c))return false; if(d!=null&&(it.kw==null||it.kw>d))return false;}
   if(cat==='pan'){const a=num(state.wattMin),b=num(state.wattMax);
     if(a!=null||b!=null){ if(it.watt==null)return false; if(a!=null&&it.watt<a)return false; if(b!=null&&it.watt>b)return false; }
     if(state.size&&it.size!==state.size)return false;}
@@ -171,7 +202,7 @@ function match(it){
 function matchSearch(it){ // пошук за назвою по ВСІХ групах (модель + постачальник + тип)
   if(state.onlyAvail&&it.avail!=='yes')return false;
   const q=state.q.trim().toLowerCase(); if(!q)return true;
-  const hay=((it.model||'')+' '+supL(it.sup)+' '+TYPE_L[it.cat]).toLowerCase();
+  const hay=((it.model||'')+' '+supL(it.sup)+' '+typeOf(it)).toLowerCase();
   return q.split(/\s+/).every(tok=>hay.includes(tok));
 }
 // Ціна під обрану плашку. Solarity-панелі мають тарифи за кількістю (cashTiers/vatTiers), решта — одне значення.
@@ -191,17 +222,25 @@ function fmtPrice(it){
   const cur=it.price&&it.price.cur?(' <span class="cur">'+it.price.cur+'</span>'):'';
   return '<td class="price">'+s+cur+'</td>';
 }
+function fmtNum(v,u){return v==null?'':(Number(v).toLocaleString('uk-UA',{maximumFractionDigits:2})+' '+u);}
+function aptChar(it){return [fmtNum(it.kw,'кВт'),fmtNum(it.kwh,'кВт·год'),it.volt?VOLT_L[it.volt]:'',it.ph===3?'3-фаз':''].filter(Boolean).join(', ');}
+// Ціна за 1 кВт·год (у валюті позиції) — щоб порівнювати АКБ і станції між собою.
+function perKwh(it){const v=priceOf(it);return (v!=null&&it.kwh)?Number(v)/it.kwh:null;}
 function charOf(it){
+  if(it.cat==='apt')return aptChar(it);
   if(it.cat==='inv')return [it.kw+' кВт',(it.ph?it.ph+'-фаз':''),it.hv?'HV':'LV'].filter(Boolean).join(', ');
   if(it.cat==='bat')return [(it.kwh!=null?it.kwh+' кВт·год':''),it.hv?'HV':'LV'].filter(Boolean).join(', ');
   return [(it.watt!=null?it.watt+' Вт':''),it.dim?it.dim+' мм':(it.size?SIZE_L[it.size]:'')].filter(Boolean).join(', ');
 }
-function specCols(){return cat==='inv'?['Потужність','Фазність','Напруга АКБ']:cat==='bat'?['Ємність','Напруга']:['Потужність','Розмір'];}
+function specCols(){if(cat==='apt')return ['Тип','Потужність','Ємність','Напруга АКБ','Ціна / кВт·год'];return cat==='inv'?['Потужність','Фазність','Напруга АКБ']:cat==='bat'?['Ємність','Напруга']:['Потужність','Розмір'];}
 function panSize(it){return it.dim?it.dim+' мм':(it.size?SIZE_L[it.size]:'—');}
-function specVals(it){return cat==='inv'?[it.kw+' кВт',it.ph+'-фазний',it.hv?'HV':'LV']:cat==='bat'?[(it.kwh!=null?it.kwh+' кВт·год':'—'),it.hv?'HV':'LV']:[(it.watt!=null?it.watt+' Вт':'—'),panSize(it)];}
+function specVals(it){if(cat==='apt'){const pk=perKwh(it);
+    return ['<span class="kind k-'+it.kind+'">'+(KIND_L[it.kind]||'')+'</span>',fmtNum(it.kw,'кВт')||'—',fmtNum(it.kwh,'кВт·год')||'—',(it.volt?VOLT_L[it.volt]:'—')+(it.ph===3?', 3-фаз':''),
+            pk!=null?Math.round(pk).toLocaleString('uk-UA')+(it.price&&it.price.cur?' '+it.price.cur:''):'—'];}
+  return cat==='inv'?[it.kw+' кВт',it.ph+'-фазний',it.hv?'HV':'LV']:cat==='bat'?[(it.kwh!=null?it.kwh+' кВт·год':'—'),it.hv?'HV':'LV']:[(it.watt!=null?it.watt+' Вт':'—'),panSize(it)];}
 // Фільтри перебудовуються ЛИШЕ при зміні вкладки (щоб поле вводу не втрачало фокус під час набору).
 function renderFilters(){
-  filtersEl.innerHTML=filtersHtml();bind();
+  filtersEl.innerHTML=filtersHtml()+(cat==='apt'&&!state.q.trim()?'<div class="hint" style="flex-basis:100%;margin:0">Усі бренди, крім Deye і Felicity: зарядні станції, системи 2в1 (Marstek тощо), АКБ, гібридні та автономні інвертори. Параметри розпізнано з назви — перед продажем звіряйте з datasheet.</div>':'');bind();
 }
 // Таблиця перемальовується при кожній зміні фільтра — поля вводу лишаються на місці.
 function renderTable(){
@@ -218,18 +257,22 @@ function renderTable(){
     if(!rows.length){tbody.innerHTML='<tr><td class="empty" colspan="7">Нічого не знайшлося за назвою.</td></tr>';return;}
     tbody.innerHTML=rows.map(it=>{const [bc,bt]=AV[it.avail];
       const ds=it.ds?'<td><a href="'+it.ds+'" target="_blank" rel="noopener">📄 Відкрити</a></td>':'<td class="spec">—</td>';
-      return '<tr><td><b>'+it.model+'</b></td><td><span class="tag">'+TYPE_L[it.cat]+'</span></td><td>'+supL(it.sup)+'</td><td><span class="badge '+bc+'">'+bt+'</span></td>'+fmtPrice(it)+'<td class="spec">'+charOf(it)+'</td>'+ds+'</tr>';
+      return '<tr><td><b>'+it.model+'</b></td><td><span class="tag">'+typeOf(it)+'</span></td><td>'+supL(it.sup)+'</td><td><span class="badge '+bc+'">'+bt+'</span></td>'+fmtPrice(it)+'<td class="spec">'+charOf(it)+'</td>'+ds+'</tr>';
     }).join('');
     return;
   }
   const cols=specCols();
-  thead.innerHTML='<tr><th>Модель</th><th>Постачальник</th><th>Наявність</th><th>Ціна</th>'+cols.map(c=>'<th>'+c+'</th>').join('')+'<th>Datasheet</th></tr>';
-  const rows=DATA.filter(match).sort((a,b)=>(a.avail==='yes'?0:1)-(b.avail==='yes'?0:1));
+  thead.innerHTML='<tr><th>Модель</th><th>Постачальник</th><th>Наявність</th><th>Ціна</th>'+cols.map(c=>'<th>'+c+'</th>').join('')+'<th>'+(cat==='apt'?'Посилання':'Datasheet')+'</th></tr>';
+  const AVO={yes:0,soon:1,no:2}, inf=x=>x==null?Infinity:Number(x);
+  let rows=DATA.filter(match).sort((a,b)=>(AVO[a.avail]??3)-(AVO[b.avail]??3));
+  if(cat==='apt'&&state.sort==='price')rows.sort((a,b)=>inf(priceOf(a))-inf(priceOf(b)));
+  if(cat==='apt'&&state.sort==='pkwh')rows.sort((a,b)=>inf(perKwh(a))-inf(perKwh(b)));
+  if(cat==='apt'&&state.sort==='kwh')rows.sort((a,b)=>(b.kwh??-1)-(a.kwh??-1));
   countEl.textContent='Знайдено: '+rows.length;
   if(!rows.length){tbody.innerHTML='<tr><td class="empty" colspan="'+(5+cols.length)+'">Нічого не знайшлося — пом’якшіть фільтри.</td></tr>';return;}
   tbody.innerHTML=rows.map(it=>{const [bc,bt]=AV[it.avail];
     const sv=specVals(it).map(v=>'<td class="spec">'+v+'</td>').join('');
-    const ds=it.ds?'<td><a href="'+it.ds+'" target="_blank" rel="noopener">📄 Відкрити</a></td>':'<td class="spec">—</td>';
+    const ds=it.ds?'<td><a href="'+it.ds+'" target="_blank" rel="noopener">📄 Відкрити</a></td>':it.url?'<td><a href="'+it.url+'" target="_blank" rel="noopener">🔗 Сторінка</a></td>':'<td class="spec">—</td>';
     return '<tr><td><b>'+it.model+'</b></td><td>'+supL(it.sup)+'</td><td><span class="badge '+bc+'">'+bt+'</span></td>'+fmtPrice(it)+sv+ds+'</tr>';
   }).join('');
 }
