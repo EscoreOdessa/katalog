@@ -6188,7 +6188,7 @@
    "volt": "24",
    "ph": null,
    "sup": "YugTorg",
-   "avail": "no"
+   "avail": "soon"
   },
   {
    "cat": "apt",
@@ -9598,22 +9598,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
-   "kw": 5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 720,
-    "vat": 864,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
    "kw": 6.5,
    "kwh": null,
@@ -9624,6 +9608,22 @@
    "price": {
     "cash": 625,
     "vat": 750,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний Dyness D5.0K-LS (5 кВт, 1 фаза)",
+   "kw": 5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 720,
+    "vat": 864,
     "cur": "$"
    }
   },
@@ -9827,6 +9827,20 @@
    }
   },
   {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 6,
+   "ph": 1,
+   "hv": false,
+   "price": {
+    "cash": 740,
+    "vat": 888,
+    "cur": "$"
+   }
+  },
+  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний Victron Energy MultiPlus 48/20k/250-100 230V (20 кВт, 1 фаза, без MPPT)",
@@ -9853,20 +9867,6 @@
    "price": {
     "cash": 4000,
     "vat": 4800,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-6K-SG06LP1-EU-BM2 (6 кВт, 1 фаза, 2 МРРТ, LV)",
-   "sup": "Atmo",
-   "avail": "soon",
-   "kw": 6,
-   "ph": 1,
-   "hv": false,
-   "price": {
-    "cash": 740,
-    "vat": 888,
     "cur": "$"
    }
   },
@@ -10757,6 +10757,20 @@
    }
   },
   {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 745,
+    "vat": 894,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
+  },
+  {
    "cat": "apt",
    "kind": "bat",
    "model": "Акумуляторний блок Sofar BTS 5K (5,12 кВт*год / 400 В)",
@@ -10774,17 +10788,17 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "yes",
-   "kwh": 5.12,
+   "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 745,
-    "vat": 894,
+    "cash": 1700,
+    "vat": 2040,
     "cur": "$"
    },
-   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
+   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -10801,20 +10815,6 @@
     "vat": 954,
     "cur": "$"
    }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1700,
-    "vat": 2040,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
   {
    "cat": "bat",
@@ -10928,6 +10928,19 @@
    "price": {
     "cash": 735,
     "vat": 882,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
+   "model": "Система керування Deye BOS-G-PDU-2 (BMS) для Deye BOS-G-Pack5.1",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 800,
+    "vat": 842.1,
     "cur": "$"
    }
   },
@@ -11147,16 +11160,17 @@
   },
   {
    "cat": "bat",
-   "model": "Система керування Deye BOS-G-PDU-2 (BMS) для Deye BOS-G-Pack5.1",
+   "model": "Акумуляторний блок Deye HV BOS-G-Pack5.1 (BOS-G pro) (5,12 кВт·год/51,2 В)",
    "sup": "Atmo",
    "avail": "soon",
-   "kwh": null,
+   "kwh": 5.12,
    "hv": true,
    "price": {
-    "cash": 800,
-    "vat": 842.1,
+    "cash": 765,
+    "vat": 918,
     "cur": "$"
-   }
+   },
+   "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
   {
    "cat": "bat",
@@ -11212,20 +11226,6 @@
     "vat": 1920,
     "cur": "$"
    }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye HV BOS-G-Pack5.1 (BOS-G pro) (5,12 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "no",
-   "kwh": 5.12,
-   "hv": true,
-   "price": {
-    "cash": 765,
-    "vat": 918,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -14730,7 +14730,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 946,
+    "cash": 753,
     "cur": "$"
    }
   },
@@ -14780,7 +14780,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1559,
+    "cash": 1398,
     "cur": "$"
    }
   },
@@ -14849,7 +14849,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1613,
+    "cash": 1559,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/1ykGv9Sg3N6BPZ7KqYPYolM8dIwDQSzG8/view?usp=sharing"
@@ -14905,7 +14905,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 1828,
+    "cash": 1844,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -14919,7 +14919,7 @@
    "ph": 1,
    "hv": false,
    "price": {
-    "cash": 1989,
+    "cash": 1952,
     "cur": "$"
    }
   },
@@ -14932,7 +14932,7 @@
    "ph": 3,
    "hv": false,
    "price": {
-    "cash": 2419,
+    "cash": 2108,
     "cur": "$"
    },
    "ds": "https://drive.google.com/file/d/13C4I1_FAQFuGYJrJTsTJfuuZY1J055uT/view?usp=sharing"
@@ -15020,7 +15020,7 @@
    "ph": 3,
    "hv": true,
    "price": {
-    "cash": 7043,
+    "cash": 6882,
     "cur": "$"
    }
   },
