@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "note": "Постачальники вживу: YugTorg, Atmo, Sakoenergy, Intersolar, SunRise, Price H, RaTech, Avtonomka, Slavik, Solarity (дзеркало). Altek/Vimmer — снимок. Бренди: Deye + Felicity; вкладка «Квартири / резерв» — усі інші бренди (станції, 2в1, АКБ, інвертори). Ціни: Готівка/ПДВ під постачальника, Solarity −5% лише на панелі.",
  "items": [
   {
@@ -9551,22 +9551,6 @@
   {
    "cat": "apt",
    "kind": "inv",
-   "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
-   "kw": 6.5,
-   "kwh": null,
-   "volt": "48",
-   "ph": 1,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 625,
-    "vat": 750,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "inv",
    "model": "Інвертор гібридний LuxPower SNA6000 Wide PV (6 кВт, 1 фаза)",
    "kw": 6,
    "kwh": null,
@@ -9577,6 +9561,22 @@
    "price": {
     "cash": 500,
     "vat": 600,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "apt",
+   "kind": "inv",
+   "model": "Інвертор гібридний LuxPower SNA PRO-EU 6.5K (6,5 кВт, 1 фаза)",
+   "kw": 6.5,
+   "kwh": null,
+   "volt": "48",
+   "ph": 1,
+   "sup": "Atmo",
+   "avail": "yes",
+   "price": {
+    "cash": 625,
+    "vat": 750,
     "cur": "$"
    }
   },
@@ -9811,6 +9811,20 @@
    }
   },
   {
+   "cat": "inv",
+   "model": "Інвертор гібридний Deye SUN-15K-SG01HP3-EU-AM2 (15 кВт, 3 фази, 2 МРРТ, HV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kw": 15,
+   "ph": 3,
+   "hv": true,
+   "price": {
+    "cash": 1420,
+    "vat": 1704,
+    "cur": "$"
+   }
+  },
+  {
    "cat": "apt",
    "kind": "inv",
    "model": "Інвертор гібридний Victron Energy MultiPlus-II 48/10000/140-100/100 (10 кВА/8 кВт, 1 фаза, без MPPT)",
@@ -9823,20 +9837,6 @@
    "price": {
     "cash": 1292.35,
     "vat": 1550.83,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "inv",
-   "model": "Інвертор гібридний Deye SUN-15K-SG01HP3-EU-AM2 (15 кВт, 3 фази, 2 МРРТ, HV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kw": 15,
-   "ph": 3,
-   "hv": true,
-   "price": {
-    "cash": 1420,
-    "vat": 1704,
     "cur": "$"
    }
   },
@@ -10715,6 +10715,20 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 5.12,
+   "hv": false,
+   "price": {
+    "cash": 745,
+    "vat": 894,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
    "model": "Акумуляторний блок Deye SE-F12-C (11,8 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "yes",
@@ -10729,17 +10743,16 @@
   },
   {
    "cat": "bat",
-   "model": "Акумуляторний блок Deye LV SE-F5 Pro-C (5,12 кВт·год/51,2 В)",
+   "model": "Акумуляторний блок Deye SE-F16 Max-H (16 кВт·год/51,2 В LV)",
    "sup": "Atmo",
    "avail": "yes",
-   "kwh": 5.12,
+   "kwh": 16,
    "hv": false,
    "price": {
-    "cash": 745,
-    "vat": 894,
+    "cash": 1850,
+    "vat": 2220,
     "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1iGNu9uSlCbYGsNkx8iJpPi7k88gkLYjr/view?usp=sharing"
+   }
   },
   {
    "cat": "apt",
@@ -10771,6 +10784,20 @@
    }
   },
   {
+   "cat": "bat",
+   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
+   "sup": "Atmo",
+   "avail": "yes",
+   "kwh": 16,
+   "hv": false,
+   "price": {
+    "cash": 1700,
+    "vat": 2040,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
+  },
+  {
    "cat": "apt",
    "kind": "bat",
    "model": "Акумуляторний блок Sofar BTS 5K (5,12 кВт*год / 400 В)",
@@ -10787,31 +10814,20 @@
    }
   },
   {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16 Max-H (16 кВт·год/51,2 В LV)",
+   "cat": "apt",
+   "kind": "bat",
+   "model": "Акумуляторний блок Pylontech Reefmagic RMB70100-Pro (7,5 кВт·год/73,6 В HV)",
+   "kw": null,
+   "kwh": 7.5,
+   "volt": "hv",
+   "ph": null,
    "sup": "Atmo",
    "avail": "yes",
-   "kwh": 16,
-   "hv": false,
    "price": {
-    "cash": 1850,
-    "vat": 2220,
+    "cash": 1350,
+    "vat": 1620,
     "cur": "$"
    }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye SE-F16-C (16 кВт·год/51,2 В LV)",
-   "sup": "Atmo",
-   "avail": "yes",
-   "kwh": 16,
-   "hv": false,
-   "price": {
-    "cash": 1700,
-    "vat": 2040,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/13bJKHU8_dRClwY8ArfHZpSZfwXbYCOED/view?usp=sharing"
   },
   {
    "cat": "apt",
@@ -10842,22 +10858,6 @@
    "price": {
     "cash": 725,
     "vat": 870,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "apt",
-   "kind": "bat",
-   "model": "Акумуляторний блок Pylontech Reefmagic RMB70100-Pro (7,5 кВт·год/73,6 В HV)",
-   "kw": null,
-   "kwh": 7.5,
-   "volt": "hv",
-   "ph": null,
-   "sup": "Atmo",
-   "avail": "yes",
-   "price": {
-    "cash": 1350,
-    "vat": 1620,
     "cur": "$"
    }
   },
@@ -11020,6 +11020,20 @@
   },
   {
    "cat": "bat",
+   "model": "Акумуляторний блок Deye HV BOS-G-Pack5.1 (BOS-G pro) (5,12 кВт·год/51,2 В)",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": 5.12,
+   "hv": true,
+   "price": {
+    "cash": 765,
+    "vat": 918,
+    "cur": "$"
+   },
+   "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
+  },
+  {
+   "cat": "bat",
    "model": "Комплект Deye GB-L 34,56 кВт·год (BMS + 6 АКБ)",
    "sup": "Atmo",
    "avail": "soon",
@@ -11163,6 +11177,19 @@
   },
   {
    "cat": "bat",
+   "model": "Система керування Deye BOS-G-PDU-2 (BMS) для Deye BOS-G-Pack5.1",
+   "sup": "Atmo",
+   "avail": "soon",
+   "kwh": null,
+   "hv": true,
+   "price": {
+    "cash": 800,
+    "vat": 842.1,
+    "cur": "$"
+   }
+  },
+  {
+   "cat": "bat",
    "model": "Комплект Deye BOS-B Pro Стійка + БМС + АКБ (10 АКБ по 16,08 = 160 кВт-год)",
    "sup": "Atmo",
    "avail": "soon",
@@ -11197,33 +11224,6 @@
    "price": {
     "cash": 914.6,
     "vat": 1098.2,
-    "cur": "$"
-   }
-  },
-  {
-   "cat": "bat",
-   "model": "Акумуляторний блок Deye HV BOS-G-Pack5.1 (BOS-G pro) (5,12 кВт·год/51,2 В)",
-   "sup": "Atmo",
-   "avail": "no",
-   "kwh": 5.12,
-   "hv": true,
-   "price": {
-    "cash": 765,
-    "vat": 918,
-    "cur": "$"
-   },
-   "ds": "https://drive.google.com/file/d/1i3AF809n7lRRBuZOAkXcy6XxyUPBUPjE/view?usp=sharing"
-  },
-  {
-   "cat": "bat",
-   "model": "Система керування Deye BOS-G-PDU-2 (BMS) для Deye BOS-G-Pack5.1",
-   "sup": "Atmo",
-   "avail": "no",
-   "kwh": null,
-   "hv": true,
-   "price": {
-    "cash": 800,
-    "vat": 842.1,
     "cur": "$"
    }
   },
